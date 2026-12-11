@@ -1,0 +1,40 @@
+When is an AI conversation enough, and when are you building a system?
+
+Here is the decision rule I use:
+
+If I am exploring an idea or completing an isolated task, interactive chat may be enough, provided I can inspect the result myself.
+
+When I need a repeatable capability that other people depend on, I would treat that as the signal to apply development methodology.
+
+For a one-off task involving sensitive data, irreversible actions, or serious consequences, I would establish stronger controls before starting.
+
+The distinction is dependable delivery - not whether some entity writes code.
+
+Consider this contrast:
+
+“Help me improve this paragraph. I’ll review the result.”
+
+versus:
+
+“Give our team a repeatable workflow that collects inputs, calls an API, validates the response, and handles failures.”
+
+For the second request, I would ask:
+
+• What must happen reliably?
+• Who depends on the result?
+• What counts as success, and how will we test it?
+• What permissions are required?
+• What happens when a step fails?
+• Who will maintain the workflow?
+
+That is my proposed boundary, not a universal threshold. A chat still needs appropriate controls. A repeatable workflow does not automatically need a custom application or an agent.
+
+The AI Architecture Playbook gives a useful implementation principle: select the least complex mechanism that reliably achieves the outcome under the required controls.
+
+Predictable work can remain in ordinary software. A model call should have an explicit justification, not be the default. Where it is justified, the playbook calls for a testable interface, preserved inputs and outputs, provenance, failure handling, and budget controls.
+
+That also changes how I would compare costs. Over a defined period, add model and infrastructure charges to the cost of development, review (including verification), rework, and maintenance time, using an agreed hourly rate. Divide the total cost by the number of outcomes that meet the defined acceptance criteria. Use the same outcome unit and quality threshold when comparing approaches. Track turnaround time separately, and price delays only where their business impact can be estimated.
+
+A great idea is a starting point. Before choosing the implementation, define what must work reliably and how you will know that it works mechanically, and how you will verify that the results are correct.
+
+#AIArchitecture #EnterpriseAI #AgenticAI #Grack
