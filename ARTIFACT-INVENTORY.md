@@ -152,3 +152,13 @@ Richard subsequently stated, **"The candidate is acceptable and correct,"** and 
 | Explicit acceptance and author direction | [Session record, sections 8-9](notes/2026-11-23-data-access-is-not-training-session.md) | User statement preserved; prior candidate state retained as historical provenance |
 
 The separate editorial/technical review supported evaluating the hook and accepted explanation together. The teaching convention allows deliberate simplification and context-dependent language in the hook while preserving technical accuracy in the explanation. It adds no new approval gate. The current publication contains only these documentation updates and the earlier discussion archive; completion of a future deck or external publication is a separate activity.
+
+
+## December 8, 2026 - Interactive chat and development methodology
+
+| Artifact | Repository path | Classification |
+| --- | --- | --- |
+| Verified LinkedIn publication | [Published-post archive](linkedin/published/2026-12-08-interactive-chat-or-development/README.md) | Published externally; exact approved text, upload graphic and ALT, with browser-observed receipt |
+| Decision rule, source boundaries and review questions | [Supporting note](notes/2026-12-08-interactive-chat-and-development-methodology.md) | Proposed supporting material for review; author proposals and acknowledged limitations retained; no canon promotion |
+
+[Live post](https://www.linkedin.com/feed/update/urn:li:share:7536160933354598400/). The source revision was `974fe99b662c6db6d43f0a6fbbbd015aad7f44a5`. Publication and approval of the LinkedIn package do not approve new Playbook canon. The publication archive preserves original receipt fields and identifies the graphic as the upload original.

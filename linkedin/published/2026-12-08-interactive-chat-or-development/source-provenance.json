@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "classification": "PUBLISHED_POST_AND_PROPOSED_SUPPORTING_NOTE_NOT_CANON",
+  "post_id": "interactive-chat-or-development",
+  "playbook_source_snapshot": {
+    "repository": "rgrack-sys/AI_Architecture_Playbook",
+    "default_branch": "main",
+    "commit_sha": "974fe99b662c6db6d43f0a6fbbbd015aad7f44a5",
+    "tree_sha": "99d01925ab42882e3af939cfa4c590684a09b4fd"
+  },
+  "agent_source_commit": "bf83a5590297665a6477d2df8b5189b133dccf55",
+  "copied_publication_artifacts": [
+    {
+      "destination": "linkedin/published/2026-12-08-interactive-chat-or-development/final-linkedin.txt",
+      "source_repository": "rgrack-sys/linkedin-publishing-agent",
+      "source_commit": "bf83a5590297665a6477d2df8b5189b133dccf55",
+      "source_path": "docs/decisions/interactive-chat-or-development/publication-v001/live-post-text.txt",
+      "sha256": "0d41151676e72417242ca72c0c379f4c3aed0f21697809eed9e7ec84f824c102"
+    },
+    {
+      "destination": "linkedin/published/2026-12-08-interactive-chat-or-development/alt-text.txt",
+      "source_repository": "rgrack-sys/linkedin-publishing-agent",
+      "source_commit": "bf83a5590297665a6477d2df8b5189b133dccf55",
+      "source_path": "docs/decisions/interactive-chat-or-development/publication-v001/live-alt-text.txt",
+      "sha256": "78b59081cf926aab610e628e0c6e8b92b40d4c40603fd641e6cd1db6b64e8822"
+    },
+    {
+      "destination": "linkedin/published/2026-12-08-interactive-chat-or-development/graphic.png",
+      "source_repository": "rgrack-sys/linkedin-publishing-agent",
+      "source_commit": "bf83a5590297665a6477d2df8b5189b133dccf55",
+      "source_path": "docs/decisions/interactive-chat-or-development/final-package-v001/package/graphic.png",
+      "sha256": "d8fcef1cd2377dd2b3fab9f7b7c102c5c7136228d41a96166af541b61ab08517"
+    },
+    {
+      "destination": "linkedin/published/2026-12-08-interactive-chat-or-development/agent-publication-receipt.json",
+      "source_repository": "rgrack-sys/linkedin-publishing-agent",
+      "source_commit": "bf83a5590297665a6477d2df8b5189b133dccf55",
+      "source_path": "docs/decisions/interactive-chat-or-development/publication-v001/receipt.json",
+      "sha256": "5a5d280ad8770fbc0b81a839cf6276f5eb4206c4b17a7e2f178bf38fe63194c6"
+    },
+    {
+      "destination": "linkedin/published/2026-12-08-interactive-chat-or-development/live-verification.json",
+      "source_repository": "rgrack-sys/linkedin-publishing-agent",
+      "source_commit": "bf83a5590297665a6477d2df8b5189b133dccf55",
+      "source_path": "docs/decisions/interactive-chat-or-development/publication-v001/live-verification.json",
+      "sha256": "f52a50aa94ee1c45c8c28fce80c5541ae205f2780b04f738f1f6aace8a3a73ab"
+    }
+  ],
+  "editorial_evidence_sha256": "a0d12682bd546c601d6596a15f94bd142c9a90d7767d2ac1b56ba85671281237",
+  "original_editorial_records": [
+    {
+      "repository": "rgrack-sys/linkedin-publishing-agent",
+      "commit": "bf83a5590297665a6477d2df8b5189b133dccf55",
+      "path": "docs/decisions/interactive-chat-or-development/claim-qualification-v001/approved-review-snapshot/claim-support-review.json",
+      "sha256": "411c5d079a5386e8b7b5891ff87b79238b95fd168fe56f67648f2b0c8091170a"
+    },
+    {
+      "repository": "rgrack-sys/linkedin-publishing-agent",
+      "commit": "bf83a5590297665a6477d2df8b5189b133dccf55",
+      "path": "docs/decisions/interactive-chat-or-development/claim-qualification-v001/neutral-claim-qualification-v001.json",
+      "sha256": "55260aa9a081137625e0ae65debe6546f43986832268bad21c625fd9983f13e2"
+    },
+    {
+      "repository": "rgrack-sys/linkedin-publishing-agent",
+      "commit": "bf83a5590297665a6477d2df8b5189b133dccf55",
+      "path": "docs/decisions/interactive-chat-or-development/research-gap-dispositions-v001/neutral-research-gap-dispositions-v001.json",
+      "sha256": "2b1f1e9eecfe4008c1ca735c56cf84a1703da83cfc6e76edd9616b0fc5e8a564"
+    },
+    {
+      "repository": "rgrack-sys/linkedin-publishing-agent",
+      "commit": "bf83a5590297665a6477d2df8b5189b133dccf55",
+      "path": "docs/decisions/interactive-chat-or-development/neutral-critique-v002.json",
+      "sha256": "073f5806badd6a4b4b5a13ca9b14499743ee1fec1da9f6fe8fa2bc3e68544e01"
+    },
+    {
+      "repository": "rgrack-sys/linkedin-publishing-agent",
+      "commit": "bf83a5590297665a6477d2df8b5189b133dccf55",
+      "path": "docs/decisions/interactive-chat-or-development/neutral-text-lock-v001.json",
+      "sha256": "65dc6466d1ac87476fb00761f2e06fb33cc3656d7453821edf8111dbc342a0c7"
+    },
+    {
+      "repository": "rgrack-sys/linkedin-publishing-agent",
+      "commit": "bf83a5590297665a6477d2df8b5189b133dccf55",
+      "path": "docs/decisions/interactive-chat-or-development/neutral-editorial-evidence.json",
+      "sha256": "321361f967dabce79a02412874bc6d610da75e8c2a08230ed1351c7dec95b115"
+    }
+  ],
+  "claim_support_assessments": [
+    {
+      "id": "C1",
+      "classification": "Direct source support",
+      "exact_passage": "The AI Architecture Playbook gives a useful implementation principle: select the least complex mechanism that reliably achieves the outcome under the required controls.",
+      "evidence_ids": [
+        "E2"
+      ],
+      "review_rationale": "E2 states the same least-complex-mechanism principle, including reliable outcome and required controls."
+    },
+    {
+      "id": "C2",
+      "classification": "Direct source support",
+      "exact_passage": "Predictable work can remain in ordinary software. A model call should have an explicit justification, not be the default.",
+      "evidence_ids": [
+        "E1"
+      ],
+      "review_rationale": "E1 keeps predictable work in ordinary software and requires justification for model calls against deterministic alternatives."
+    },
+    {
+      "id": "C3",
+      "classification": "Direct source support",
+      "exact_passage": "Where it is justified, the playbook calls for a testable interface, preserved inputs and outputs, provenance, failure handling, and budget controls.",
+      "evidence_ids": [
+        "E1"
+      ],
+      "review_rationale": "E1 explicitly lists these implementation requirements for justified model calls."
+    },
+    {
+      "id": "C4",
+      "classification": "Author inference",
+      "exact_passage": "A repeatable workflow does not automatically need a custom application or an agent.",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "review_rationale": "The sources support selecting among ordinary software, direct integration, models and agents. The precise sentence is a qualified inference, not a quoted universal threshold."
+    },
+    {
+      "id": "P1",
+      "classification": "Author-proposed decision rule",
+      "exact_passage": "If I am exploring an idea or completing an isolated task, interactive chat may be enough, provided I can inspect the result myself.\n\nWhen I need a repeatable capability that other people depend on, I would treat that as the signal to apply development methodology.",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "review_rationale": "The sources support mechanism selection, prototyping and governed production calls. They do not establish when personal inspection makes chat sufficient or prove the exact proposed chat/development boundary."
+    },
+    {
+      "id": "P2",
+      "classification": "Author risk recommendation",
+      "exact_passage": "For a one-off task involving sensitive data, irreversible actions, or serious consequences, I would establish stronger controls before starting.",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "review_rationale": "Operational risk and required controls are source-backed considerations. The exact three-part one-off trigger is the author's recommendation."
+    },
+    {
+      "id": "P3",
+      "classification": "Author-proposed checklist",
+      "exact_passage": "• What must happen reliably?\n• Who depends on the result?\n• What counts as success, and how will we test it?\n• What permissions are required?\n• What happens when a step fails?\n• Who will maintain the workflow?",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "review_rationale": "Several concerns align with testability, governance, failure handling and maintainability in E1/E2. The complete six-question checklist is an author synthesis, not established in full by the excerpts."
+    },
+    {
+      "id": "P4",
+      "classification": "Source-backed principle with author-proposed calculation",
+      "exact_passage": "That also changes how I would compare costs. Over a defined period, add model and infrastructure charges to the cost of development, review (including verification), rework, and maintenance time, using an agreed hourly rate. Divide the total cost by the number of outcomes that meet the defined acceptance criteria. Use the same outcome unit and quality threshold when comparing approaches. Track turnaround time separately, and price delays only where their business impact can be estimated.",
+      "evidence_ids": [
+        "E2",
+        "E3"
+      ],
+      "review_rationale": "E2/E3 support cost per verified outcome and inclusion of non-token costs. The exact hourly-rate calculation, comparison denominator, quality threshold and handling of priced delays are the author's operational method, not a prescribed source formula."
+    },
+    {
+      "id": "P5",
+      "classification": "Author closing recommendation",
+      "exact_passage": "A great idea is a starting point. Before choosing the implementation, define what must work reliably and how you will know that it works mechanically, and how you will verify that the results are correct.",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ],
+      "review_rationale": "E1 supports testable interfaces and correctness requirements; E2 begins with outcome and controls. The particular wording and distinction between mechanical operation and result correctness are author guidance."
+    }
+  ],
+  "claim_qualification_decision": {
+    "decision": "QUALIFIED",
+    "actor": "Richard Grack",
+    "instruction": "OK - approve the claim-to-source assessment for draft 4. Prepare the package and stop at my next approval gate.",
+    "note": "Original review snapshot remains historically proposed; this later qualification approved the assessment."
+  },
+  "source_excerpt_provenance": [
+    {
+      "id": "E1",
+      "authority": "AUTHORITATIVE",
+      "source_path": "ai-architecture-playbook-canon/canon/03-agentic-architecture-governed-delegation.md",
+      "source_blob_sha": "739b4b85c4fafa00a02693e0ac5c1efde001b3b4",
+      "source_commit_sha": "974fe99b662c6db6d43f0a6fbbbd015aad7f44a5",
+      "source_tree_sha": "99d01925ab42882e3af939cfa4c590684a09b4fd",
+      "start_line": 162,
+      "end_line": 216,
+      "excerpt_sha256": "5b30e1412cac59187635e02194ba4dfd8ca2ccae4317f5fd844ef108abe62d25"
+    },
+    {
+      "id": "E2",
+      "authority": "AUTHORITATIVE",
+      "source_path": "ai-architecture-playbook-canon/canon/02-ai-ready-enterprise-architecture.md",
+      "source_blob_sha": "654f8427f6ba4bb85505819b1503459c27c82aba",
+      "source_commit_sha": "974fe99b662c6db6d43f0a6fbbbd015aad7f44a5",
+      "source_tree_sha": "99d01925ab42882e3af939cfa4c590684a09b4fd",
+      "start_line": 826,
+      "end_line": 830,
+      "excerpt_sha256": "cf11cd2150502d5bed75dcec1d4426aa738c71c11b11b7ca41afb70e3efa2b1c"
+    },
+    {
+      "id": "E3",
+      "authority": "SUPPORTING",
+      "source_path": "notes/2026-11-07-technology-mechanisms-and-execution.md",
+      "source_blob_sha": "0882c663c5d8e0e6e1376fc2ff8e60dafedea708",
+      "source_commit_sha": "974fe99b662c6db6d43f0a6fbbbd015aad7f44a5",
+      "source_tree_sha": "99d01925ab42882e3af939cfa4c590684a09b4fd",
+      "start_line": 26,
+      "end_line": 33,
+      "excerpt_sha256": "1d2ab4661d1aede75ad6b0a62dd923da1b2305eb7794738767ed7e10afe4e523"
+    }
+  ],
+  "historical_research_gaps": [
+    {
+      "gap_id": "G1",
+      "exact_gap": "Direct evidence for chat being sufficient for exploration, writing improvement, or isolated human-reviewed tasks is absent; present these as proposed examples.",
+      "decision": "AUTHOR_PROPOSAL",
+      "draft_passages": [
+        "Here is the decision rule I use:",
+        "If I am exploring an idea or completing an isolated task, interactive chat may be enough, provided I can inspect the result myself.",
+        "That is my proposed boundary, not a universal threshold."
+      ],
+      "rationale": "The locked draft presents the chat-sufficiency boundary as Richard's proposed decision rule, qualified by personal inspection and risk controls. This disposition preserves the original absence of direct evidence and does not assert a universal threshold or promote the proposal to a source-established finding."
+    },
+    {
+      "gap_id": "G2",
+      "exact_gap": "The complete requirements–tests–permissions–failure handling–maintenance checklist is an author-proposed synthesis, not a checklist established in full by the supplied excerpts.",
+      "decision": "AUTHOR_PROPOSAL",
+      "draft_passages": [
+        "For the second request, I would ask:",
+        "• What must happen reliably?\n• Who depends on the result?\n• What counts as success, and how will we test it?\n• What permissions are required?\n• What happens when a step fails?\n• Who will maintain the workflow?",
+        "That is my proposed boundary, not a universal threshold."
+      ],
+      "rationale": "The locked draft introduces the development questions as Richard's proposed checklist. The supplied source supports underlying concerns but does not establish this entire checklist; the original research limitation remains intact."
+    }
+  ],
+  "original_research_sha256": "fffe164ef1ea0c74c328b36be3cf577dab10b06a1841abd6271b8b83a80a66d7",
+  "critic_findings": [
+    {
+      "finding_id": "F1",
+      "severity": "MINOR",
+      "category": "ENTERPRISE_APPLICABILITY",
+      "challenged_claim": "“Where it is justified, the playbook calls for a testable interface, preserved inputs and outputs, provenance, failure handling, and budget controls.”",
+      "rationale": "This accurately reflects E1, but “preserved inputs and outputs” leaves an important implementation ambiguity: preserving suitable audit evidence is not necessarily the same as retaining complete raw payloads. The draft explicitly includes sensitive-data use cases. Its general controls caveat helps, but readers could still interpret this list as recommending unrestricted payload retention.",
+      "support": [
+        "E1"
+      ],
+      "recommended_test_or_change": "Clarify that preservation must respect approved access, minimization, redaction, and retention constraints. Test the recommendation against a workflow whose inputs contain sensitive information or credentials.",
+      "author_disposition": null
+    },
+    {
+      "finding_id": "F2",
+      "severity": "MINOR",
+      "category": "CLARITY",
+      "challenged_claim": "“Over a defined period, add model and infrastructure charges to the cost of development, review (including verification), rework, and maintenance time…”",
+      "rationale": "The proposed numerator does not unambiguously include non-model API charges or workflow-platform fees, even though the example workflow calls an API. These might be intended as infrastructure charges, but that accounting boundary is unstated. E2 and E3 explicitly distinguish API costs from model costs, making this a scope ambiguity rather than a contradiction.",
+      "support": [
+        "E2",
+        "E3"
+      ],
+      "recommended_test_or_change": "Make explicit whether infrastructure includes external API, service, and platform fees. Check the formula against both a subscription-based chat approach and a workflow with separately metered model and non-model services, without double-counting charges.",
+      "author_disposition": null
+    }
+  ],
+  "text_lock_dispositions": [
+    {
+      "finding_id": "F1",
+      "decision": "ACKNOWLEDGE"
+    },
+    {
+      "finding_id": "F2",
+      "decision": "ACKNOWLEDGE"
+    }
+  ],
+  "text_lock_instruction": "Acknowledge both minor findings and lock draft 4 as written. Stop at my next approval gate.",
+  "limitations": [
+    "Publishing does not establish the author-proposed rules as universal thresholds or Playbook canon.",
+    "Series review PASS covered one prior post; publication-history coverage was incomplete.",
+    "The browser agent verified live text and ALT bytes; live graphic comparison was visual.",
+    "The retained PNG is the exact approved upload original. LinkedIn-served image byte identity is not claimed.",
+    "Original receipt source_writeback_authorized=false remains historical and unchanged. Contribution preparation is recorded separately."
+  ]
+}

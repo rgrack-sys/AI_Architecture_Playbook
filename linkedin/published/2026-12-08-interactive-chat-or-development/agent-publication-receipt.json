@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "record_type": "BROWSER_OBSERVED_PUBLICATION_RECEIPT",
+  "post_id": "interactive-chat-or-development",
+  "outcome": "PUBLISHED_VERIFIED",
+  "author": "Richard Grack",
+  "observer": "Codex browser agent",
+  "observed_at": "2026-12-08T20:14:44.422Z",
+  "published_at": null,
+  "published_at_note": "Exact server publication timestamp not observed; the UI showed now, then 1m and Edited.",
+  "destination": "LinkedIn - Richard Grack personal profile",
+  "profile_url": "https://www.linkedin.com/in/richardgrack/",
+  "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7536160933354598400/",
+  "publication_identifier": "urn:li:share:7536160933354598400",
+  "publication_authorization": {
+    "instruction": "OK - publish the approved package to LinkedIn using the browser, including the ALT text. Verify the live post and stop at my next approval gate.",
+    "record": "authorization.json",
+    "record_sha256": "fb5ec0055ec2932d9bc983147ccd4279abc352ba6404dc4389c54750c4219f4f"
+  },
+  "method": "User-authorized browser UI in existing Chrome session",
+  "package_sha256": "db5694c7b8ac21951b9a0d3084a8d561ae67f8c7a4932f00f4534394089f650f",
+  "text_sha256": "0d41151676e72417242ca72c0c379f4c3aed0f21697809eed9e7ec84f824c102",
+  "uploaded_graphic_sha256": "d8fcef1cd2377dd2b3fab9f7b7c102c5c7136228d41a96166af541b61ab08517",
+  "alt_sha256": "78b59081cf926aab610e628e0c6e8b92b40d4c40603fd641e6cd1db6b64e8822",
+  "verification": {
+    "live_text_exact_match": true,
+    "live_text_characters": 2432,
+    "live_alt_exact_match": true,
+    "live_alt_characters": 804,
+    "persisted_content_reloaded": true,
+    "graphic_loaded": true,
+    "graphic_visual_comparison": "PASS: four approved illustrated panels, headers, takeaway and Richard Grack footer inspected on the live page.",
+    "served_graphic_dimensions": [
+      603,
+      754
+    ],
+    "served_graphic_byte_hash": null,
+    "served_graphic_byte_hash_note": "LinkedIn serves a resized image; upload bytes were hashed, live display was visually verified. No claim of byte identity for served media.",
+    "visibility": "Global / Anyone",
+    "evidence": [
+      "publication-success-ui.txt",
+      "prepublication-ui-check.json",
+      "live-verification.json",
+      "live-post-text.txt",
+      "live-alt-text.txt",
+      "live-post-ui.txt",
+      "live-post.jpg",
+      "live-graphic.jpg",
+      "preservation.json",
+      "package-verify-after.json"
+    ]
+  },
+  "recovery": {
+    "initial_spacing_mismatch_preserved": "initial-live-formatting.json",
+    "action": "Edited the existing post once to restore the exact approved line breaks.",
+    "final_result": "After reload, complete text and ALT matched approved hashes.",
+    "posts_created": 1,
+    "if_outcome_uncertain": "Inspect the existing permalink and receipt before any retry; do not create a duplicate."
+  },
+  "native_workflow": {
+    "state": "GRAPHIC_LOCKED",
+    "all_114_post_files_unchanged": true,
+    "historical_transitions_reconstructed": false,
+    "native_publisher_invoked": false,
+    "historical_package_publication_authorized": false,
+    "publication_authorized_by_separate_current_instruction": true,
+    "note": "The native operator has no real publication adapter; this separate browser-observed receipt records the actual external outcome without rewriting sealed state or historical preparation metadata."
+  },
+  "authority_boundary": {
+    "source_writeback_performed": false,
+    "source_writeback_authorized": false,
+    "canon_promotion_performed": false,
+    "native_author_attested_history_created": false,
+    "note": "Agent browser observation is not a post-publication author attestation. Optional external contribution/export requires separate destination authorization and review."
+  },
+  "stop_point": "Publication and verification complete. Return the live receipt for author review. Do not continue into an optional source export or canon workflow without separate explicit authorization."
+}

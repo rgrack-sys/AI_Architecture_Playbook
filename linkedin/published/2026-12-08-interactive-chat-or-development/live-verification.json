@@ -1,0 +1,19 @@
+{
+  "observed_at": "2026-12-08T20:14:44.422Z",
+  "method": "Browser UI after reload",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7536160933354598400/",
+  "publication_identifier": "urn:li:share:7536160933354598400",
+  "account": "Richard Grack",
+  "visibility": "Global / Anyone",
+  "text_exact_match": true,
+  "text_sha256": "0d41151676e72417242ca72c0c379f4c3aed0f21697809eed9e7ec84f824c102",
+  "text_characters": 2432,
+  "alt_exact_match": true,
+  "alt_sha256": "78b59081cf926aab610e628e0c6e8b92b40d4c40603fd641e6cd1db6b64e8822",
+  "alt_characters": 804,
+  "image_loaded": true,
+  "image_width": 603,
+  "image_height": 754,
+  "post_count_created": 1,
+  "formatting_repair": "Edited same post once to restore approved blank lines; reloaded exact text verified."
+}
