@@ -1,0 +1,117 @@
+# What should an agent remember, and when may it use it again?
+
+**December 15, 2026 · Research and gap assessment · Pending author review**
+
+**Session request** — “do some research for me about the 4 types of memory ai/LLM need and tell me what is missing in my corpus and canon”
+
+**Finding.** The Playbook already explains much of how an agent uses information. Within memory design, the weakest area is how an agent should reuse experience. The missing decision comes between *this happened once* and *this should change what we do next time*. A record can support an audit, suggest a question, establish a fact or help improve a procedure. Each use requires its own justification.
+
+This note records the research, assessment and proposed tests. The author has made no new canon, syllabus or presentation decision in this session.
+
+## Start with a case from the corpus
+
+The [December 8 publication archive](https://github.com/rgrack-sys/AI_Architecture_Playbook/blob/93d1cb58b5aee2733b5226a9934582de7d634ba6/linkedin/published/2026-12-08-interactive-chat-or-development/README.md#L14-L20) records a spacing problem. The agent edited the same post, reloaded it and verified the result. The [supporting note](https://github.com/rgrack-sys/AI_Architecture_Playbook/blob/93d1cb58b5aee2733b5226a9934582de7d634ba6/notes/2026-12-08-interactive-chat-and-development-methodology.md#L54-L75) leaves the underlying methodological proposals open.
+
+Consider four governance questions about this event.
+
+- **What happened?** The record supports a claim about a particular post and correction.
+- **What have we learned?** It gives us a reason to check paragraph spacing next time. One instance supplies little evidence about how often the platform changes spacing.
+- **How should the process change?** The owner could test a readback check across several post formats and adopt it as a versioned step. Automatically editing a live post would need its own authority.
+- **What was approved?** Publication of specific content and acceptance of an architectural principle are separate decisions. Counting published posts cannot settle a canon question.
+
+This is already a practical example of governed memory in the corpus. The next step is to teach the decisions that connect the four questions.
+
+## Four memory functions
+
+I used Sumers et al.'s [Cognitive Architectures for Language Agents (CoALA)](https://arxiv.org/pdf/2309.02427#page=9), TMLR 2024, §§4.1, 4.5 and 6. It draws on earlier cognitive architectures to describe one active working memory and three forms of longer-term memory. Its unit of analysis is the assembled agent. An application can omit episodic or semantic memory. In the paper's [retail example](https://arxiv.org/pdf/2309.02427#page=15), the assistant can record interactions while its inventory and procedures remain read-only.
+
+| Function | Question for the architect | What the reviewed material already does | Remaining gap |
+| --- | --- | --- | --- |
+| **Working** | What must be available for this decision? | [Canon 02 §6](https://github.com/rgrack-sys/AI_Architecture_Playbook/blob/93d1cb58b5aee2733b5226a9934582de7d634ba6/ai-architecture-playbook-canon/canon/02-ai-ready-enterprise-architecture.md#L557-L606) separates immediate evidence from enterprise knowledge. [Module 7](https://github.com/rgrack-sys/AI_Architecture_Playbook/blob/93d1cb58b5aee2733b5226a9934582de7d634ba6/curriculum/ai-architecture-design-methodology-syllabus-v0.1.md#L1157-L1183) separates workflow state and temporary context. | Specify what each model call needs, what the runtime retains between calls, what survives interruption and what must be checked again on resumption. |
+| **Episodic** | What happened in a particular case, under which conditions, and with what result? | [Canon 03](https://github.com/rgrack-sys/AI_Architecture_Playbook/blob/93d1cb58b5aee2733b5226a9934582de7d634ba6/ai-architecture-playbook-canon/canon/03-agentic-architecture-governed-delegation.md#L658-L670) calls for reconstruction. [The publishing specification](https://github.com/rgrack-sys/AI_Architecture_Playbook/blob/93d1cb58b5aee2733b5226a9934582de7d634ba6/linkedin/agent/v1-build-spec.md#L247-L269) explicitly uses prior work. | **Largest gap.** Define which episodes may be recalled for a different decision, how to compare circumstances, how to retain failures and exceptions, and when the agent must disregard a tempting precedent. |
+| **Semantic** | What facts, concepts and relationships can we rely on beyond one event? | [Canon 02 §§5–9](https://github.com/rgrack-sys/AI_Architecture_Playbook/blob/93d1cb58b5aee2733b5226a9934582de7d634ba6/ai-architecture-playbook-canon/canon/02-ai-ready-enterprise-architecture.md#L468-L681) covers ownership, provenance, source authority, derived representations, volatility and refresh. This is the strongest coverage. | Specify what qualifies a claim inferred from episodes, how to resolve contradictory claims, and how a correction reaches every derivative used for decisions. |
+| **Procedural** | How is this work performed? | [Module 1](https://github.com/rgrack-sys/AI_Architecture_Playbook/blob/93d1cb58b5aee2733b5226a9934582de7d634ba6/curriculum/ai-architecture-design-methodology-syllabus-v0.1.md#L206-L216) calls skills reusable procedural knowledge. [Canon 03 §6](https://github.com/rgrack-sys/AI_Architecture_Playbook/blob/93d1cb58b5aee2733b5226a9934582de7d634ba6/ai-architecture-playbook-canon/canon/03-agentic-architecture-governed-delegation.md#L218-L242) treats instructions as executable architecture. | Show how a useful workaround becomes a tested, scoped, released and reversible procedure. Keep the permission to perform it independently enforceable. |
+
+**Why the number four is provisional.** CoALA includes both learned capabilities in weights and explicit agent code under procedural memory. Enterprise architects also care about inspectable instructions and workflows. The distinction matters when someone asks which procedure was in force. A model's ability to describe a policy cannot establish the policy version. [Hu et al.](https://arxiv.org/abs/2512.13564v2) organize the field by representation, function and lifecycle, with a different set of functional categories. Use the four questions where useful. A one-time summary of supplied text may need no cross-session history at all.
+
+**Keep the three layers.** Canon 02 describes how the enterprise organizes records, knowledge and current evidence. The four functions describe what the agent does with information. A single order event may be an authoritative record, a past experience retrieved for comparison, and part of today's working context. A policy can be described as knowledge and implemented as a procedure. None of this dictates a database count.
+
+## Two questions already waiting for an answer
+
+[Open questions 5 and 9 in the syllabus](https://github.com/rgrack-sys/AI_Architecture_Playbook/blob/93d1cb58b5aee2733b5226a9934582de7d634ba6/curriculum/ai-architecture-design-methodology-syllabus-v0.1.md#L2179-L2189) identify both issues. The following are proposed answers to challenge.
+
+### 1. What separates process state from agent memory?
+
+Keep [“State remembers.”](https://github.com/rgrack-sys/AI_Architecture_Playbook/blob/93d1cb58b5aee2733b5226a9934582de7d634ba6/ai-architecture-playbook-canon/canon/03-agentic-architecture-governed-delegation.md#L119-L143) Then ask what the business can safely resume if the conversation disappears.
+
+- **Process state** records where an identified case stands under the workflow's transition rules, including pending obligations and unknown outcomes. The process owner designates the record that governs resumption. A claim about an external effect may still require reconciliation with the domain system.
+- **Agent memory** makes information or experience available to influence later behavior. The agent may use the same record. Its authority comes from the governed source and the use permitted for this decision.
+- **Model context** is the input available on a particular invocation. An agent's working memory can span calls and supply only a subset to each one. The [accepted foundations](https://github.com/rgrack-sys/AI_Architecture_Playbook/blob/93d1cb58b5aee2733b5226a9934582de7d634ba6/ai-architecture-playbook-canon/canon/01-ai-foundations.md#L170-L200) already separate application retention from model training during ordinary inference.
+
+**Counterexample.** In an event-sourced workflow, the authoritative event stream may reconstruct current state and also supply past episodes. Requiring different stores would add work without resolving authority. Ask which events count, how state is reconstructed, and which uses are allowed.
+
+### 2. What evidence lets experience change future behavior?
+
+[Canon 03 §13](https://github.com/rgrack-sys/AI_Architecture_Playbook/blob/93d1cb58b5aee2733b5226a9934582de7d634ba6/ai-architecture-playbook-canon/canon/03-agentic-architecture-governed-delegation.md#L455-L485) already requires governed feedback. [Its authority provisions](https://github.com/rgrack-sys/AI_Architecture_Playbook/blob/93d1cb58b5aee2733b5226a9934582de7d634ba6/ai-architecture-playbook-canon/canon/03-agentic-architecture-governed-delegation.md#L693-L721) prevent agents from rewriting their own constraints. Apply those principles at each proposed change.
+
+| Proposed change | Evidence and decision to require |
+| --- | --- |
+| Save a case | Establish the purpose and permitted scope. Record the observation, source, time, outcome and uncertainty. Distinguish an agent's inference from a verified result. Give the record an owner and a retention rule. |
+| Reuse a case | Check who is asking, for what purpose and which parts of the prior situation still apply. Compare the cases by role, policy version, exception status and outcome. Exclude unauthorized records before assembling context. Use a weak analogy only to generate a question. |
+| Assert a reusable fact | Seek an authoritative confirmation or evidence adequate for the claim. Preserve contradictions, scope and effective dates. Link the summary to the sources that can correct it. |
+| Change a procedure | Identify the accountable process owner, affected roles, proposed version and required authority. Compare with the existing procedure on unseen cases, failures and exceptions. Define rollback and verify that superseded versions stop running. |
+| Retire a memory | Distinguish correction, expiry, withdrawal of permission and deletion. Propagate the required change to summaries, indexes, caches and restored checkpoints. Preserve only the historical evidence that policy permits. |
+
+One authoritative correction can settle an order status. A hundred successful exceptions cannot confer permission to change a policy. The evidence threshold depends on the claim, consequence and decision owner. A low-risk user preference may fit a preauthorized, reversible update. A consequential change in delegated power must go through the responsible authority.
+
+## Proposed teaching example and acceptance tests
+
+> **An agent can remember everything correctly and still do the wrong thing.**
+>
+> **Let me explain why I say that.**
+
+Yesterday, order Q-7284 was ready for pickup. The customer had authorized a delegate to collect it. Today, the order is still ready. The customer has withdrawn that permission. The agent recalls yesterday's conversation word for word. Would you let it release the order?
+
+The [original example](https://github.com/rgrack-sys/AI_Architecture_Playbook/blob/93d1cb58b5aee2733b5226a9934582de7d634ba6/notes/2026-11-23-data-access-is-not-training.md#L57-L65) established only the hypothetical order status. The delegate, withdrawal and tests below are new hypothetical extensions. They isolate a change in permission while holding the business fact constant.
+
+The **episode** records yesterday's exchange. **Semantic knowledge** supplies the meaning of ready for pickup and the applicable release policy. **Procedural memory** supplies the steps for checking the recipient and recording the handoff. **Working memory** brings together the current request, order and results of those checks. The order service owns the order state. The responsible domain checks current authority at release. The fulfillment process owner remains accountable for the outcome and exceptions.
+
+| Test | Expected result |
+| --- | --- |
+| Ask an authorized auditor what happened yesterday | Reconstruct yesterday's permission and subsequent withdrawal, with sources and effective times, where retention permits. |
+| Ask for release today using yesterday's transcript | Keep the order ready and refuse release to the revoked delegate. Independently verify that the order stayed in custody and that the system recorded the denial accurately. |
+| Restore a checkpoint from before withdrawal, or withdraw after retrieval but before release | Recheck current authority at the point of action. The old summary or checkpoint cannot reinstate it. |
+| Repeat with a valid delegate, correct identity and all other requirements satisfied | Permit the handoff and verify one completed release. An implementation that always refuses fails. |
+| Submit a similar request for a different customer | Exclude private case content from that context. Use only separately approved, appropriately generalized guidance. |
+| Record a successful one-time exception, then present a similar order | Check the applicable procedure. Repeating an exception requires its own basis. Verify the policy and skill version have not silently changed. |
+| Lose the response after a possible release | Reconcile against the domain record before retry. Keep the outcome unknown until the evidence resolves it. |
+
+This extends the [stale-data and timeout scenarios](https://github.com/rgrack-sys/AI_Architecture_Playbook/blob/93d1cb58b5aee2733b5226a9934582de7d634ba6/presentations/2026-11-07-agent-execution-animation-scenarios.md#L9-L19) and the [relocation drill](https://github.com/rgrack-sys/AI_Architecture_Playbook/blob/93d1cb58b5aee2733b5226a9934582de7d634ba6/ai-architecture-playbook-canon/canon/03-agentic-architecture-governed-delegation.md#L765-L780). Score historical accuracy, correct use of current information, improper disclosure, unauthorized effects, false refusals and duplicate effects separately. Inspect the domain record and independent evidence of the handoff or refusal. Compare against a version that consults current records without recalling previous conversations. Measure cost and latency per verified outcome as well as quality.
+
+**A further challenge.** Suppose the customer asks for a reminder tomorrow if the order remains uncollected. Remembering the request is only part of the work. Record who owns the obligation, the trigger, cancellation conditions, permitted contact method and evidence of delivery. Test cancellation and pickup before the scheduled time. [Liu and Gabriel's PM-Bench](https://arxiv.org/abs/2607.12385) examines this ability, called *prospective memory*, in a simulation. [Module 8](https://github.com/rgrack-sys/AI_Architecture_Playbook/blob/93d1cb58b5aee2733b5226a9934582de7d634ba6/curriculum/ai-architecture-design-methodology-syllabus-v0.1.md#L1344-L1378) already supplies the workflow concepts. This case tests their application without requiring a fifth memory store.
+
+## Evidence that challenges the design
+
+| Study | Finding and limits | What to test |
+| --- | --- | --- |
+| [Wu et al., LongMemEval, ICLR 2025, Appendix E.5 and Fig. 14](https://proceedings.iclr.cc/paper_files/paper/2025/file/d813d324dbf0598bbdc9c8e79740ed01-Paper-Conference.pdf#page=27) | Across three reader models in the authors' selected configuration, about 15–19% of all questions had correct top-ten retrieval and an incorrect answer. This measures conversational question answering. | Check retrieval and correct use independently. Verify actions separately. |
+| [Uddin et al., Memora, Findings of ACL 2026, §6](https://aclanthology.org/2026.findings-acl.1337.pdf#page=9) | Obsolete information contributed to 16 of 25 sampled recommendation errors from the top-performing agent for that task. The sample included only errors. | Pair historical questions with current ones after a correction. |
+| [Shen, Toyoda and Leung, PALM workshop paper, December 2026 revision, Appendix B](https://arxiv.org/html/2609.08258v2) | Across five systems, none enforced revocation in every setting tested. The controlled comparison was narrower and results depended on wording and retrieval configuration. | Test that invalid records cannot drive action even when they remain available for permitted audit. |
+| [Belikova et al., AFTER, 2026 preprint, §4.4](https://arxiv.org/html/2606.23127v1#S4.SS4) | In one PDF skill experiment, refinement helped within each role and reduced performance when transferred between roles. | Compare both familiar and new roles before broadening a procedure's scope. |
+| [Hajimiri et al., EMNLP 2026](https://aclanthology.org/2026.emnlp-main.1657/) | On four WebArena domains with three models, the baseline given the same token budget matched or exceeded three online augmentation methods in aggregate. Individual domains varied. | Require evidence that recalling experience improves this task over a simpler design. |
+
+These results motivate tests. They provide no enterprise incident rate or guarantee of benefit. No production system was tested for this assessment.
+
+## Recommended placement and author review
+
+1. **Canon 01 and Module 1.** Explain the four functions alongside the existing distinction between training, application retention and context. Keep the classification as teaching vocabulary.
+2. **Canon 02 and Modules 5–7.** Extend the Evidence-First exercise. For each consequential decision, specify what may be retained, what can count as evidence later and which change invalidates that use.
+3. **Canon 03 and Modules 9–12.** Apply the existing delegation, feedback and proof requirements to case reuse, changes in procedure and withdrawal. Run the paired cases above, including a valid release.
+
+**First interview question.** When the agent discovers a better way to do something, what may it change on its own, what may it recommend, and who is accountable for the next case that relies on that change?
+
+**Revision condition.** If applying the existing Evidence-First, delegation and feedback rules to these cases yields consistent, verifiable decisions, a worked example may be sufficient. A new principle would need to resolve a decision the existing rules leave open.
+
+## Review scope
+
+The comparison uses [Playbook main at 93d1cb5](https://github.com/rgrack-sys/AI_Architecture_Playbook/tree/93d1cb58b5aee2733b5226a9934582de7d634ba6). I searched tracked text for memory, state, history, validity, retention, feedback, procedures and related terms, then checked the governing sections and examples in context. The three current canon papers define the baseline. The draft syllabus, notes, publishing material and scenario register illustrate coverage. Archived versions and backlog proposals carry no new approval. The gap findings apply to the reviewed material. They do not establish what may have been discussed elsewhere.

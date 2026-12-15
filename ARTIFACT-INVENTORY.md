@@ -162,3 +162,7 @@ The separate editorial/technical review supported evaluating the hook and accept
 | Decision rule, source boundaries and review questions | [Supporting note](notes/2026-12-08-interactive-chat-and-development-methodology.md) | Proposed supporting material for review; author proposals and acknowledged limitations retained; no canon promotion |
 
 [Live post](https://www.linkedin.com/feed/update/urn:li:share:7536160933354598400/). The source revision was `974fe99b662c6db6d43f0a6fbbbd015aad7f44a5`. Publication and approval of the LinkedIn package do not approve new Playbook canon. The publication archive preserves original receipt fields and identifies the graphic as the upload original.
+
+## December 15, 2026 — Agent memory research and gap assessment
+
+[2026-12-15-agent-memory-gap-assessment.md](notes/2026-12-15-agent-memory-gap-assessment.md) records the session request, compares four agent memory functions with the canon and supporting corpus, and proposes tests for reuse of prior experience, revocation and changes to procedures. The research addresses syllabus questions 5 and 9. It awaits author review. Canon, curriculum and presentation materials remain unchanged.
