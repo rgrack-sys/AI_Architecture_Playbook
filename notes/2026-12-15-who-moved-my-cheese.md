@@ -54,3 +54,45 @@ A fast, reversible experiment makes Scurry an asset. A rollout based on the wron
 This example applies the Playbook’s distinction between [discovering a capability and designing a production process](../ai-architecture-playbook-canon/canon/02-ai-ready-enterprise-architecture.md#2-process-first-ai-architecture) and its requirement to [compare outcomes with the baseline](../ai-architecture-playbook-canon/canon/02-ai-ready-enterprise-architecture.md#9-prove). See also [AI Architecture Starts Before the AI](../linkedin/01_ai_architecture_starts_before_the_ai.md).
 
 **Question for further discussion.** When every department can demonstrate a working solution, who has the authority to decide that the enterprise should eliminate the work that solution performs?
+
+## Who is holding my cheese hostage?
+
+**December 15, 2026 · Richard’s question and hypothesis · Open for review**
+
+The preceding discussion asked whether AI changes the competitive relationship between the person who knows how to do something and the person who understands what needs to be done and why. Richard identified this as one of the central questions and wrote:
+
+> this becomes one of the most important questions.  the one who knows what needs to be done does not necessarily need the one who knows how to do it.
+>
+> the cost of development is significantly reduced.  the cost of production is now much higher.
+> it is almost not a question of who moved my cheese, but rather " who is holding my cheese hostage?"
+
+### What changes hands?
+
+**Interpretation for discussion.** The cheese here is the ability to turn an understood business need into a dependable result on the business’s timetable. A specialist who controls implementation capacity can effectively decide which ideas get tested. AI can give a domain expert a credible alternative. Even if the expert ultimately hires the same specialist, the negotiation changes once the expert can demonstrate the idea, test assumptions and reject an inadequate implementation.
+
+The word *necessarily* matters. A person who understands the problem and can verify a result may be able to finish the work independently. For a shared service, the same person may be able to build it but unable to tell when it silently fails. AI can also help engineers learn a domain. The advantage depends on who can establish what is true in this business and recognize consequential exceptions.
+
+### Is someone holding up a decision, or protecting a promise?
+
+Suppose Haw builds a rule to send a shipping notice on carrier pickup. A replay shows that some carriers occasionally skip the first scan. Waiting for a scan could now leave a customer uninformed even after delivery. Asking Haw to prove how those orders are handled protects a customer promise. The fulfillment owner must decide what customers should be told when the evidence is missing.
+
+Now suppose the owner has approved the exception rule, the relevant tests pass and the change falls within an existing grant of authority. If Haw still waits six weeks for a specialist to repeat the same checks by hand, ask which remaining risk requires that person’s intervention. The dependency may be a consequence of how the enterprise organized the work. A scarce engineer could build and maintain those checks once for every team making the same class of change.
+
+The same test applies to Haw. If only Haw knows what the rule means or how to recover when it fails, he has made himself indispensable to everyone who relies on it. A platform can create a similar dependency if the organization cannot recover the workflow and its state elsewhere.
+
+### What would prove the cost claim?
+
+Separate the cost to build, the cost to qualify and release, and the ongoing cost to operate, change and recover. Compare equivalent outcomes, service levels, risk and time periods. Include remediation and support labor wherever the enterprise books it.
+
+- **Share of cost.** In an illustrative first year, development falls from $80,000 to $20,000. Release and operations stay at $20,000. Their share rises from 20% to 50% with no dollar increase.
+- **Cost of one service.** Running a model on each order can introduce evaluation, monitoring and usage costs. Haw could instead use AI during development and deploy an ordinary event rule. Measure both approaches before generalizing.
+- **Cost across the enterprise.** If ten departments each launch a service that costs $5,000 a year to run, they have committed $50,000 a year. Compare the total against what those services replace and the additional business value they deliver. A higher bill alone says little about the cost per successful outcome.
+
+### Evidence and limits
+
+- [Dell’Acqua et al., The Cybernetic Teammate, NBER Working Paper 33641](https://doi.org/10.3386/w33641). In a randomized experiment with 776 Procter & Gamble professionals, AI-assisted individuals matched unaided pairs on average in early product innovation. The study tested proposals. Operating a production service requires separate evidence.
+- [Demirer, Musolff and Yang, Writing Code vs. Shipping Code, September 2026 revision, NBER Working Paper 35275](https://doi.org/10.3386/w35275). A matched study of more than 500,000 GitHub developers estimated cumulative gains of 240% in commits and 30% in releases across successive tool generations. These are output measures. Neither figure establishes a change in operating costs.
+
+The argument draws on [production confidence](2026-12-15-production-confidence.md), [approval by class](../ai-architecture-playbook-canon/canon/02-ai-ready-enterprise-architecture.md#approval-by-class-of-improvement) and [the vendor exit test](../ai-architecture-playbook-canon/canon/03-agentic-architecture-governed-delegation.md#acceptance-test-vendor-exit--relocation-drill). No canon or presentation change was requested.
+
+**Open question for the architect.** Which parts of the specialist’s judgment must be exercised afresh for each change, and which can the enterprise build into the environment so others can act safely without waiting for that specialist?
