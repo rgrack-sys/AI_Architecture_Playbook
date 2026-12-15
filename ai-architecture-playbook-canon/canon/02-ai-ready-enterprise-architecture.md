@@ -901,6 +901,16 @@ Capture trigger, actor, work and decision steps, tacit human practices, business
 
 ### Progressive mechanism selection
 
+> **Sometimes automation is the best solution. It doesn't always need to be an AI workflow.**
+
+**Let me explain why I say that.**
+
+Can we accomplish the entire business outcome with ordinary automation? Suppose a supplier sends a structured file of inventory updates. Software can validate the records, apply the approved changes, reconcile the resulting counts and route discrepancies to the responsible person. If that meets the business requirements, the automation is the solution.
+
+If the supplier also sends free-form explanations for discrepancies, evaluate whether a model would help interpret those messages. That decision applies to the step that needs interpretation. See [Canon 03's model-invocation necessity gate](03-agentic-architecture-governed-delegation.md#model-invocation-necessity-gate).
+
+*Teaching clarification from Richard Grack, December 15, 2026.*
+
 Select the least complex mechanism that reliably achieves the outcome under the required controls. Compare deterministic workflow and direct API integration, model-mediated calls, agent-directed tool use, and deterministic execution with bounded agentic exception handling. Introduce model reasoning only when the task requires it; place it behind a replaceable governed interface. The existence of an MCP server, a skill, a model, or an agent framework is not itself a business requirement.
 
 Evaluate **cost per verified outcome**, not just model-token cost: API charges, model tokens, orchestration overhead, retries, human review, latency, recovery and operational complexity all count. Optimize unnecessary invocation and workflow design before optimizing prompts in isolation.
