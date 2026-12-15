@@ -96,3 +96,49 @@ Separate the cost to build, the cost to qualify and release, and the ongoing cos
 The argument draws on [production confidence](2026-12-15-production-confidence.md), [approval by class](../ai-architecture-playbook-canon/canon/02-ai-ready-enterprise-architecture.md#approval-by-class-of-improvement) and [the vendor exit test](../ai-architecture-playbook-canon/canon/03-agentic-architecture-governed-delegation.md#acceptance-test-vendor-exit--relocation-drill). No canon or presentation change was requested.
 
 **Open question for the architect.** Which parts of the specialist’s judgment must be exercised afresh for each change, and which can the enterprise build into the environment so others can act safely without waiting for that specialist?
+
+## Who can afford to say no?
+
+**December 15, 2026 · Richard’s challenge · Discussion, pending review**
+
+> but there is a level of power shift that we have not seen before.
+> when the "knows what neds to be done" entity becomes "now has capability to do it with Ai" entity, the  the "knows how to do it entity" loses power and viability.
+> but that over empower the "controller of the Ai"
+> the bill that used to be $x can overnight become $100x or a $1000x
+> what will Hem or Haw do?  sniff and scurry have already been managed out.  how will the bill get paid?
+
+### Two transfers of power
+
+I previously treated technical know-how as something the domain expert could acquire on demand. Richard’s challenge exposes the condition behind that claim. The domain expert may have gained access to a capability that another party can reprice or withdraw.
+
+First, Hem and Haw can bypass Sniff and Scurry. Then the enterprise removes the people who could operate the old process, judge a replacement and move the work. Unless someone else can do those things, the enterprise has given up a bargaining option. Hem and Haw can have more autonomy at work while their employer has less freedom to choose its supplier.
+
+The economic precedent is the [hold-up problem](https://lawreview.uchicago.edu/online-archive/renegotiation-design-contract). The UK Competition and Markets Authority discusses how [switching costs affect competition among foundation models](https://assets.publishing.service.gov.uk/media/661e5a4c7469198185bd3d62/AI_Foundation_Models_technical_update_report.pdf#page=56) in §§3.49–3.55. The question specific to this scenario is how much leverage one supplier gains when the enterprise relies on the same service both to perform the work and to replace that service. The claim of unprecedented scale remains open.
+
+### What can the bill consume?
+
+Illustrative monthly figures for unchanged workload and service quality. Assume $20,000 in previous staffing costs was fully replaced by a $1,000 service. Hold other costs fixed. The price shocks are hypothetical, with no assumption about any actual supplier’s intentions or contract terms.
+
+| Monthly AI bill | Effect relative to the former $20,000 monthly cost |
+| --- | --- |
+| $1,000 at adoption | $19,000 saved |
+| $19,000 at 19× | $1,000 saved. The supplier now receives $18,000 of the original $19,000 saving as additional revenue. |
+| $100,000 at 100× | $80,000 more than the former cost |
+| $1,000,000 at 1,000× | $980,000 more than the former cost |
+
+The old payroll is a historical comparison. Finance may already have committed the savings elsewhere. Each month at unchanged volume now requires $99,000 or $999,000 above the current AI budget. The enterprise can fund that gap temporarily, renegotiate, reduce paid usage, switch, recover costs from customers where feasible, or suspend work. A spending limit protects cash and may also stop the operation. The accountable owner needs to know what happens to outstanding obligations when the limit is reached.
+
+Hem and Haw may both pay the first bill if they can. Haw’s test is whether he can name the last bill he has to pay. If a replacement takes 90 days to qualify and available cash covers only ten days, technical portability alone will not keep orders moving.
+
+### Proposed extension to the vendor-exit drill
+
+[Canon 03 already tests recovery time, cost, lost capability and sharp price changes](../ai-architecture-playbook-canon/canon/03-agentic-architecture-governed-delegation.md#acceptance-test-vendor-exit--relocation-drill). Change who takes the test and what they can spend.
+
+1. Before retiring a critical internal capability, run a controlled exercise using only the people and contracted support that will remain. Exclude departing experts and the incumbent AI, including its use to write or evaluate the replacement.
+2. Give the team a real operating deadline, a declared transition budget and unfinished orders with exceptions. Require the process owner to specify the minimum service that must continue and who verifies the results.
+3. Demonstrate the fallback within those limits. Include the cash needed before receipts arrive, the work that must stop, the backlog that accumulates and the cost of recovery. Confirm the alternative does not fail with the same provider.
+4. If the team cannot do it, identify the missing capability and the person authorized to fund it or knowingly accept the exposure. Repeat after material staffing or platform changes.
+
+**Boundary case.** If Haw used AI to build an ordinary shipping rule that runs independently, a price shock may affect future changes while today’s orders keep moving. If each shipment requires the supplier’s live inference, the supplier can affect every order. Test both ongoing execution and the ability to repair the system after the next change.
+
+**Question for discussion.** How much of the apparent saving came from doing the work more efficiently, and how much came from giving up the ability to do it another way?
