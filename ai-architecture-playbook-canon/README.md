@@ -38,7 +38,7 @@ The explanation supplies the precise meaning, evidence, example, and material bo
 
 Keep the catchphrase and its explanation associated in the canon, talk track, and accompanying material. A slide can carry the short phrase while speaker notes or the next part of the same teaching segment carry the explanation. When reusing an excerpt, preserve a route to that explanation rather than rewriting every hook as a technical paragraph.
 
-Approved examples include [data access and training](canon/01-ai-foundations.md#7-data-access-is-not-model-training--november-23-2026) and [the pickup authorization example](canon/03-agentic-architecture-governed-delegation.md#14-memory-and-the-authority-to-act).
+Approved examples include [data access and training](canon/01-ai-foundations.md#7-data-access-is-not-model-training--november-23-2026), [regulated information in task context](canon/02-ai-ready-enterprise-architecture.md#13-regulated-information-in-task-context) and [the pickup authorization example](canon/03-agentic-architecture-governed-delegation.md#14-memory-and-the-authority-to-act).
 
 ## Canonical papers
 
@@ -75,6 +75,7 @@ Approved examples include [data access and training](canon/01-ai-foundations.md#
    - Continuous knowledge synchronization
    - Data in motion and volatility
    - CDPs in the architecture
+   - [Purpose, authorized retention and evidence of disposition](canon/02-ai-ready-enterprise-architecture.md#13-regulated-information-in-task-context)
    - [Governing the reuse of experience, correction, revocation and deletion](canon/02-ai-ready-enterprise-architecture.md#12-governing-the-reuse-of-experience)
 
 3. `canon/03-agentic-architecture-governed-delegation.md`
@@ -93,6 +94,7 @@ Approved examples include [data access and training](canon/01-ai-foundations.md#
    - Portable agency and retained institutional knowledge (November 20, 2026)
    - Closed-loop outcome feedback
    - [Memory and the authority to act, procedure changes and acceptance tests](canon/03-agentic-architecture-governed-delegation.md#14-memory-and-the-authority-to-act)
+   - [Scenario 10. Temporary use and demonstrable disposal](canon/03-agentic-architecture-governed-delegation.md#scenario-10-temporary-use-and-demonstrable-disposal)
    - Emerging Reference Architecture — Draft 0.1
 
 ## Working architectural theses

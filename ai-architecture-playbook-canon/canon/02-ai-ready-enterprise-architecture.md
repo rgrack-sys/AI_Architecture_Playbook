@@ -428,7 +428,7 @@ Evidence-First does not prohibit preliminary reasoning. A model may need to reas
 6. Qualify that evidence against the applicable requirements.
 7. Only then rely on reasoning to establish a conclusion or take action.
 
-For evidence the system retained from earlier work, apply [the rules for reuse in section 12](#12-governing-the-reuse-of-experience).
+Before retrieval, [check whether the execution path can honor the rules for each copy](#13-regulated-information-in-task-context). For evidence the system retained from earlier work, apply [the rules for reuse in section 12](#12-governing-the-reuse-of-experience).
 
 ### Canonical question
 
@@ -778,6 +778,43 @@ Use lineage to find affected summaries, indexes, caches, delegated copies and ch
 **Would this require a live query for every memory?** A stable formatting preference can remain useful under a scoped, reversible rule. A revocable pickup authorization may change while a customer is standing at the counter. Set the allowable delay, enforcement point and fallback according to the consequence of being wrong. Where current authority is required and cannot be established, pause or escalate.
 
 **What would change the design?** Reassess when the purpose, population, cost of verification, source reliability or consequences change. Compare against obtaining current evidence directly. Retain additional history only where its demonstrated benefit or an explicit evidence obligation justifies its cost and exposure.
+
+---
+
+## 13. Regulated information in task context
+
+**Working canon · December 15, 2026.** Keep the teaching hook and explanation together.
+
+> **Permission to use information does not give the agent permission to keep it.**
+
+**Let me explain why I say that.**
+
+An agent may be authorized to retrieve regulated information to complete a specific task. That authorization may expire the moment the task is completed.
+
+The architecture must be capable of enforcing that restriction throughout the entire execution environment.
+
+A benefits workflow may need to confirm coverage for a particular date. If an authorized service can return the answer, why give the model a copy of the medical record? Even the answer may be sensitive. Decide which information each component may receive, how long it may hold it and what evidence must survive.
+
+### Apply the Evidence-First Gate before disclosure
+
+Ask what information the decision needs, who may process it for this purpose, and what must happen to each copy when that purpose ends. The same authorization may expressly cover both use and retention. Permission to use alone establishes no such retention right.
+
+1. **Identify the rule for each copy.** The accountable owner establishes the permitted purpose, recipients, minimum data, authorized uses, retention trigger, deadline and evidence required under applicable law, contracts and policy. Distinguish the source record, temporary working data, authorized output and audit evidence.
+2. **Qualify the execution path before retrieval.** Check the runtime, model provider, tools, delegated agents and downstream services. Include their logging, caching, recovery and secondary uses. If a service cannot honor the required disposition, keep the information out of that service. Use an eligible path, reduce the input where sufficient or stop and escalate.
+3. **Enforce the boundary throughout execution.** Prevent prohibited writes to histories, traces, queues, summaries, indexes, checkpoints and reusable skills. Track the authorized copies and any derivatives that carry restricted information. On completion, cancellation, timeout or failure, end access when due and ensure cleanup survives interruption.
+4. **Resolve competing obligations by scope.** The source may have to preserve the original while the task must clear its copy. A retention requirement for one record does not authorize unrestricted reuse elsewhere. Route unresolved conflicts to the responsible privacy or records owner before proceeding.
+
+### Evidence of disposition
+
+> **The architecture must be able to demonstrate what happened to the information after it was used.**
+
+A cleared prompt establishes little about a processor's logs. Ending access, preventing persistence and verifying deletion answer different questions. Specify what a verifier must inspect for each system and how quickly. For a delayed purge, document the restriction on access, approved deadline and pending verification. Reapply restrictions before a restored copy becomes usable.
+
+Retain only permitted evidence of the rule, operation reference, systems covered, times, outcomes, exceptions and accountable owner. Protect that evidence and apply its own retention schedule. Avoid recreating the sensitive content in the receipt. Report the limits of provider assurances. Where required evidence is missing, keep the disposition open.
+
+**Stress test.** A service offers to delete its prompt log tomorrow. If the task prohibits persistent logging, the initial write already violates the rule. If policy permits a bounded period of storage, verify that the service meets that deadline. Reassess eligibility when the service, configuration, purpose or governing rule changes.
+
+See [Scenario 10](03-agentic-architecture-governed-delegation.md#scenario-10-temporary-use-and-demonstrable-disposal) and the [regulatory sources and scope](../../notes/2026-12-15-agent-memory-gap-assessment.md#regulated-information-in-task-context).
 
 ---
 

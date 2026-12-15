@@ -170,3 +170,7 @@ The separate editorial/technical review supported evaluating the hook and accept
 ## December 15, 2026 — Memory in the working canon
 
 The [follow-up decision and review record](notes/2026-12-15-agent-memory-gap-assessment.md#canon-integration) supersedes the pending status above. Richard selected the pickup teaching unit and CoALA classification and directed completion of the identified gaps. The [canon index](ai-architecture-playbook-canon/README.md#canonical-papers) links to the new sections in Canon 01 (§8), Canon 02 (§12) and Canon 03 (§14). The tests describe expected behavior. No curriculum or presentation files changed.
+
+## December 15, 2026 — Regulated information in task context
+
+[Review and acceptance](notes/2026-12-15-agent-memory-gap-assessment.md#disposition-review-and-acceptance) records the author instruction, regulatory limits and stress tests. Canon 02 §13 adds the teaching unit and disposition requirements. Canon 03 §14 adds scenario 10 to the nine earlier memory scenarios. Execution remains unverified.

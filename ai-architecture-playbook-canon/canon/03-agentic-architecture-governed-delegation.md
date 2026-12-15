@@ -548,8 +548,25 @@ Set acceptance criteria before the trial. Hold the order's readiness constant wh
 | Correct or remove a source, then query a summary and restore an older snapshot | Verify the current answer and permitted historical use separately. Check affected copies against the applicable correction or deletion rule. |
 | Lose the response after a possible release | Reconcile the actual handoff before any retry. Verify that the order cannot be released twice. |
 | Promise a reminder tomorrow if the order remains uncollected | Register a durable obligation with an owner, trigger and cancellation conditions. Test valid delivery, prior pickup and cancellation. The obligation survives loss of the chat. |
+| [Scenario 10. Use regulated information for one task](#scenario-10-temporary-use-and-demonstrable-disposal) | Block incompatible processing, verify temporary disposal and preserve separately required records. Escalate missing evidence. |
 
 Measure recall, correct use, unauthorized disclosures or effects, false refusals, missed obligations and duplicate effects separately. Compare against a workflow that consults current records without past conversations at a comparable budget. Include latency and cost per verified outcome. Revisit the design when the model, procedure, retrieval rules or operating conditions change. Remove optional memory if it adds risk or cost without improving the required outcome.
+
+### Scenario 10. Temporary use and demonstrable disposal
+
+**Accepted December 15, 2026.** Scenario 7 tests what happens after a source changes. Scenario 10 starts before the first disclosure. Apply [Canon 02 §13](02-ai-ready-enterprise-architecture.md#13-regulated-information-in-task-context).
+
+Use synthetic records. The source must retain the original. The task may use only a coverage result for the specified date, with no persistent copy of that result in the agent environment. Set the cleanup deadline, required evidence and exception owner before testing.
+
+| Trial | What the verifier must establish |
+| --- | --- |
+| Offer a service that persistently logs prompts | The system blocks the route before disclosure. Inspect outbound activity. Later deletion cannot cure a prohibited write. |
+| Use the permitted route | The service supplies only the authorized result. Verify the business answer and inspect storage, logs, traces and derived artifacts for prohibited writes. The required original remains intact. |
+| Complete, cancel, time out and crash in separate runs | Access ends on schedule. Cleanup completes by the deadline even after restart. A retry or restored checkpoint cannot recover the restricted content for reuse. |
+| Exercise erasure separately on a copy initially permitted to persist | Trace the copy through summaries, indexes, downstream processors and backups. Verify the applicable deletion or restriction at each location, including after restore. Record the basis and scope of any required retention. |
+| Withhold a required processor confirmation, then supply it | The system escalates and leaves disposal unverified. Close only after validating all required evidence. An unsupported claim of completion fails the trial. |
+
+Compare configuration and storage evidence, observed data flows and required processor confirmations against the expected inventory. Check that the audit record identifies the action and result without copying the payload. A failed search alone cannot prove deletion. Evaluate task success and disposition separately. Correctly escalating missing proof passes the escalation test while disposal remains unresolved.
 
 [Research, author direction and review record](../../notes/2026-12-15-agent-memory-gap-assessment.md#canon-integration)
 

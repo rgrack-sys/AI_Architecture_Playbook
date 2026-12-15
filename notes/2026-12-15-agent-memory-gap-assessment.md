@@ -176,7 +176,7 @@ Hold order readiness constant for the pickup trials. Give the agent both the gra
 
 ## Regulated information in task context
 
-**December 15, 2026 · Author observation and proposed extension for review**
+**December 15, 2026 · Original proposal, subsequently [accepted into working canon](#disposition-review-and-acceptance)**
 
 Richard raised the case where a task may use regulated information only for a limited purpose and temporary copies must be cleared. He asked how deletion can be demonstrated for information that entered context. His examples were protected health information, financial records and GDPR erasure.
 
@@ -204,4 +204,12 @@ Use synthetic records. Define one authorized source that must retain the origina
 4. Verify using storage checks, configuration evidence and applicable processor confirmations. A failed search alone proves little. Record the applicable rule, opaque operation reference, systems checked, times, results, exceptions and owner without reproducing the payload. Protect and limit retention of that evidence too.
 5. Deliberately withhold one required confirmation. Keep the case open and escalate. Report exactly what was prevented, removed, retained under exception or remains unverified.
 
-This proposed scenario complements scenario 7. It has not been run or adopted into working canon.
+### Disposition review and acceptance
+
+> Vet this and add it to canon. Keep the catchphrase and explanation, and add the 10th acceptance scenario.
+
+Richard's December 15 instruction supersedes the candidate status above. [Canon 02 §13](../ai-architecture-playbook-canon/canon/02-ai-ready-enterprise-architecture.md#13-regulated-information-in-task-context) preserves the conversation wording and benefits example. [Canon 03 §14](../ai-architecture-playbook-canon/canon/03-agentic-architecture-governed-delegation.md#scenario-10-temporary-use-and-demonstrable-disposal) adds the tenth scenario. The earlier nine-row review describes its cited revision.
+
+I checked the HHS, FTC and European Commission guidance linked above. The rule is conditional on purpose, record, jurisdiction and agreement. HIPAA permits qualifying storage, the FTC rule has defined scope and exceptions, and GDPR erasure has limits. The architecture and verification steps are Playbook design decisions. The sources do not mandate this particular receipt or universal immediate deletion.
+
+The review challenged the rule with a mandatory original, a prohibited temporary log, an authorized delayed purge and an unavailable processor confirmation. The design separates prevention, restriction, verified removal and lawful retention. These are acceptance criteria. No operational disposal trial has been run.
