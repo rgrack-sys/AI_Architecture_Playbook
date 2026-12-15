@@ -47,3 +47,17 @@ The missing mechanism connects the Learn step to the person authorized to change
 **Illustrative figures only.** Suppose six of forty posts needed four minutes of spacing repair each. A replay flagged five affected posts and one clean post. If each flag takes thirty seconds to review and each true flag prevents the repair, expected savings are 5 × 4 − 6 × 0.5 = 17 minutes per forty posts before implementation and maintenance. The check missed one problem. An owner could authorize warnings for ten posts without authorizing edits, blocking or permanent adoption.
 
 **Open question.** Which impacts require immediate interruption, and which proposals should wait for the next scheduled review?
+
+## Who decides when human review is required?
+
+**December 15, 2026 · Richard’s clarification**
+
+> the determination of what should be human rewiewed is a matter of governance.  the governance rules need to be a part of the business contexts if the ability to improve  and adapt can scale
+
+[Canon 02 on business context](../ai-architecture-playbook-canon/canon/02-ai-ready-enterprise-architecture.md#canonical-principle--data-readiness-and-business-context) already includes applicable rules and exceptions. Richard applies this principle to the decision to change the process itself. The impact assessment supplies evidence. Governance determines when human review is required. The earlier suggestion to route recommendations by impact alone was incomplete.
+
+**Interpretation for discussion.** The business owner defines the applicable rule for a class of changes. The business context identifies which version applies to this process, actor and proposed effect. The harness enforces it. Where an approved rule covers the change, record the rule, scope and evidence relied on. If approval is missing or ambiguous, keep the existing procedure in force and route the proposal to the accountable owner. Distinguish when someone must decide from when someone needs to be informed.
+
+**Boundary case.** An owner authorizes advisory checks on ten drafts. The ten checks can run within that grant. Blocking publication and extending the trial both require their own basis. What conditions, if any, could the owner approve in advance for permanent adoption?
+
+The example and proposed enforcement mechanism remain open for discussion. No operating authority or canon change is recorded here.
