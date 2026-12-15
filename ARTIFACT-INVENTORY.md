@@ -166,3 +166,7 @@ The separate editorial/technical review supported evaluating the hook and accept
 ## December 15, 2026 — Agent memory research and gap assessment
 
 [2026-12-15-agent-memory-gap-assessment.md](notes/2026-12-15-agent-memory-gap-assessment.md) records the session request, compares four agent memory functions with the canon and supporting corpus, and proposes tests for reuse of prior experience, revocation and changes to procedures. The research addresses syllabus questions 5 and 9. It awaits author review. Canon, curriculum and presentation materials remain unchanged.
+
+## December 15, 2026 — Memory in the working canon
+
+The [follow-up decision and review record](notes/2026-12-15-agent-memory-gap-assessment.md#canon-integration) supersedes the pending status above. Richard selected the pickup teaching unit and CoALA classification and directed completion of the identified gaps. The [canon index](ai-architecture-playbook-canon/README.md#canonical-papers) links to the new sections in Canon 01 (§8), Canon 02 (§12) and Canon 03 (§14). The tests describe expected behavior. No curriculum or presentation files changed.

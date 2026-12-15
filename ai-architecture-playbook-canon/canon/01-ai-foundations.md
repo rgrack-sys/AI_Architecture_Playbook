@@ -198,3 +198,40 @@ The precise short summary remains available alongside the hooks:
 > **Querying your data can inform the answer without training the model.**
 
 **Vetting and provenance:** [Supporting analysis, primary sources, and qualifications](../../notes/2026-11-23-data-access-is-not-training.md); [conversation record and explicit acceptance](../../notes/2026-11-23-data-access-is-not-training-session.md). The technical candidate was independently reviewed before acceptance. The subsequent editorial review confirmed that retaining the hooks with this explanation preserves its meaning and scope.
+
+---
+
+## 8. The four CoALA memory functions
+
+**Working canon · December 15, 2026.** Richard adopted the CoALA classification as the Playbook's teaching vocabulary for agent memory.
+
+Ask what the work requires the agent to remember. Then ask what makes that information available when the agent needs it.
+
+Sumers, Yao, Narasimhan and Griffiths describe one short-term working memory and three longer-term memory functions in [*Cognitive Architectures for Language Agents* (CoALA), §4.1](https://arxiv.org/pdf/2309.02427#page=9). The classification applies to the assembled agent. Consider a customer order awaiting pickup.
+
+| Function | Question | Meaning in CoALA | Application to the pickup decision |
+| --- | --- | --- | --- |
+| **Working memory** | What do I need right now? | The active goals, observations and intermediate results available during a decision. These can span model calls. | The order identifier, the identity of the person at the counter and the results of the current checks. |
+| **Episodic memory** | What happened on a particular occasion? | Experience from earlier decisions, including actions and their outcomes. | Yesterday the customer named someone else to collect this order. Today the customer withdrew that permission. |
+| **Semantic memory** | What do we know and what does it mean? | Facts, concepts and relationships the agent can draw on. | “Ready for pickup” describes the condition of the order. The release policy defines who may collect it. |
+| **Procedural memory** | How do we perform the work? | Implicit capabilities in model weights and explicit procedures in agent code. | The workflow verifies the recipient, checks effective permission, controls the handoff and records the outcome. |
+
+In an enterprise, instructions, skills and workflow definitions can make a procedure inspectable, testable and transferable. A model may know how to carry out a procedure while the domain still requires a particular approved version and separate permission to execute it.
+
+### What does “State remembers” mean?
+
+**Process state** records where an identified case stands under its transition rules. It includes obligations, approvals, pending work and uncertain outcomes. The process owner designates which records govern resumption.
+
+**Agent memory** makes experience, knowledge and procedures available to influence a decision. A single event stream can reconstruct the current case and supply an earlier case for comparison. The first use depends on the authoritative events needed to reconstruct that case under the workflow's ordering rules. The second depends on relevance and permission to reuse the history.
+
+**Model context** is what the model receives for a particular invocation. The runtime can retain the order identifier across steps and provide only the information each call needs. A prior answer can reappear through a saved summary while the model's trained parameters remain unchanged. Section 7 explains why that distinction matters.
+
+**Test the distinction.** Remove the conversation. Can the business reconstruct the pending pickup, identify an unresolved handoff and determine which checks must run again? If the only evidence of completion was a sentence in the chat, reconcile the outcome before resuming.
+
+### Limits of the classification
+
+CoALA permits agents with no episodic or semantic memory. A one-time summary may need only the supplied material and the capability to summarize it. The [CoALA retail example, §6](https://arxiv.org/pdf/2309.02427#page=15) allows the agent to record interactions while keeping inventory and code read-only. Select functions and permissions separately.
+
+The [three enterprise layers](02-ai-ready-enterprise-architecture.md#6-three-architectural-layers) describe how the organization supplies records, knowledge and current evidence. The four functions describe how an agent uses information. They impose no database count or required sequence. Other research [groups memory by form, function and lifecycle](https://arxiv.org/abs/2512.13564v2). Revisit the classification if a distinction changes the design and these questions fail to expose it.
+
+Continue with [governing reuse](02-ai-ready-enterprise-architecture.md#12-governing-the-reuse-of-experience) and [the pickup decision](03-agentic-architecture-governed-delegation.md#14-memory-and-the-authority-to-act).

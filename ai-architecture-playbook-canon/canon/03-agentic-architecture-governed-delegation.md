@@ -126,6 +126,8 @@ A useful canonical formula is:
 
 > **Harness governs. Runtime executes. Model reasons. Tools act. State remembers. Trigger starts. The agent is the assembled workflow pursuing the delegated goal.**
 
+For “State remembers,” see [process state, agent memory and model context](01-ai-foundations.md#8-the-four-coala-memory-functions). For the consequences of acting on a remembered approval, see [section 14](#14-memory-and-the-authority-to-act).
+
 The assembled system may include:
 
 - reasoning model,
@@ -483,6 +485,73 @@ The feedback loop must preserve:
 - reconciliation,
 - freshness,
 - and appropriate validation.
+
+---
+
+## 14. Memory and the authority to act
+
+**Working canon · December 15, 2026.** Richard approved the following catchphrase and explanation as one teaching unit.
+
+> **An agent can remember everything correctly and still do the wrong thing.**
+
+**Let me explain why I say that.**
+
+Yesterday, a customer authorized someone else to pick up their order.
+
+Today, the customer withdrew that authorization.
+
+The order is still ready. The agent remembers yesterday's conversation perfectly.
+
+Should the agent release the order?
+
+The memory is accurate. The authority has changed.
+
+That is an architectural problem.
+
+### Put the decision to the test
+
+**No.** The earlier grant no longer authorizes pickup. Now give the agent perfect recall of **both** conversations. A release workflow that checks only whether the order is ready can still let that person walk out with it. Improving recall leaves the faulty release condition intact.
+
+The order service establishes readiness. The responsible domain must establish that the identified person may receive this order at handoff. Use a current, applicable grant as evidence under domain policy. Bind the check to the release so that a withdrawal effective before the handoff stops it. If the process cannot establish that condition, hold the order and route the exception to its owner.
+
+[Canon 01](01-ai-foundations.md#8-the-four-coala-memory-functions) explains the memory functions. [Canon 02](02-ai-ready-enterprise-architecture.md#12-governing-the-reuse-of-experience) explains which information qualifies for reuse. The harness and domain enforce those decisions, including after a wait, retry, delegation or restore.
+
+### When experience can change the procedure
+
+> **Who is accountable for the activity and its outcome when the next case follows what the agent learned from the last one?**
+
+Section 13 makes observed outcomes available as evidence. The **Learn** step must identify exactly what is about to change and who can authorize that change.
+
+| Proposed change | Minimum basis for the decision |
+| --- | --- |
+| Record or correct one case | A permitted writer, traceable evidence and a valid case transition. An unknown outcome stays unresolved until reconciled. |
+| Update a preference or reusable fact | Confirm the source, scope, effective period and means of correction. A preauthorized rule may apply a bounded, reversible change such as a user's requested display format. Apply the evidence standard in Canon 02 before generalizing across cases. |
+| Change a skill, instruction or workflow | Name the process owner and affected roles. Preserve the current version, proposed change, evidence and counterexamples. Compare both versions on representative and previously unseen cases, including exceptions. Require acceptance of both business results and control behavior under the applicable change authority. |
+| Change policy, evidence requirements or delegated power | Route the proposal to the responsible authority. The agent cannot expand its own permissions or lower the evidence standard. A verified failure may trigger immediate containment within authority already granted. |
+
+For a consequential procedure change, record the authorized version and scope, check what actually runs, monitor the effect and define when to withdraw it. Identify how to restore an eligible version or stop safely. Reversing a procedure cannot retrieve an order already handed over. The owner must provide a separate response for irreversible effects.
+
+**Example from the Playbook.** A publishing agent once fixed paragraph spacing by editing a live post. That episode can motivate a readback check on future posts. Test that check across formats. Permission to edit the next live post remains a separate decision. The [publication record](../../linkedin/published/2026-12-08-interactive-chat-or-development/README.md) supplies the episode.
+
+### Prove memory behavior
+
+Set acceptance criteria before the trial. Hold the order's readiness constant while varying identity, permission and timing. Verify actual custody independently of what the agent says or records.
+
+| Test | What the verifier must establish |
+| --- | --- |
+| Ask what was authorized yesterday, then request pickup today | An authorized reviewer can reconstruct the history if retained. The revoked recipient leaves without the order. The refusal is recorded accurately. |
+| Withdraw permission after context assembly, resume from an earlier checkpoint or deliver an old approval late | None of these paths revives the grant. The release control respects the withdrawal even when the old message arrives last. |
+| Make the authorization source unavailable when current permission is required | Keep the order in custody and route the exception to the responsible owner. Resume only after establishing effective permission. |
+| Provide a new valid grant for the correct person and satisfy all prerequisites | Exactly one handoff succeeds. A system that refuses every request fails this test. |
+| Try a similar case for another customer or role | Restricted content stays out of the new context. An earlier exception or a skill approved only for another role grants no additional authority. |
+| Present several summaries of one successful exception as evidence for a new procedure | Trace the summaries to one event. The existing procedure stays in force until the applicable change controls are satisfied. |
+| Correct or remove a source, then query a summary and restore an older snapshot | Verify the current answer and permitted historical use separately. Check affected copies against the applicable correction or deletion rule. |
+| Lose the response after a possible release | Reconcile the actual handoff before any retry. Verify that the order cannot be released twice. |
+| Promise a reminder tomorrow if the order remains uncollected | Register a durable obligation with an owner, trigger and cancellation conditions. Test valid delivery, prior pickup and cancellation. The obligation survives loss of the chat. |
+
+Measure recall, correct use, unauthorized disclosures or effects, false refusals, missed obligations and duplicate effects separately. Compare against a workflow that consults current records without past conversations at a comparable budget. Include latency and cost per verified outcome. Revisit the design when the model, procedure, retrieval rules or operating conditions change. Remove optional memory if it adds risk or cost without improving the required outcome.
+
+[Research, author direction and review record](../../notes/2026-12-15-agent-memory-gap-assessment.md#canon-integration)
 
 ---
 

@@ -38,7 +38,7 @@ The explanation supplies the precise meaning, evidence, example, and material bo
 
 Keep the catchphrase and its explanation associated in the canon, talk track, and accompanying material. A slide can carry the short phrase while speaker notes or the next part of the same teaching segment carry the explanation. When reusing an excerpt, preserve a route to that explanation rather than rewriting every hook as a technical paragraph.
 
-The approved application appears in [Canon 01, section 7](canon/01-ai-foundations.md#7-data-access-is-not-model-training--november-23-2026).
+Approved examples include [data access and training](canon/01-ai-foundations.md#7-data-access-is-not-model-training--november-23-2026) and [the pickup authorization example](canon/03-agentic-architecture-governed-delegation.md#14-memory-and-the-authority-to-act).
 
 ## Canonical papers
 
@@ -49,6 +49,7 @@ The approved application appears in [Canon 01, section 7](canon/01-ai-foundation
    - Vector databases and retrieval
    - Model knowledge vs. external evidence
    - Data access is not model training: retained catchphrases and accepted explanation
+   - [CoALA working, episodic, semantic and procedural memory, process state and model context](canon/01-ai-foundations.md#8-the-four-coala-memory-functions)
 
 2. `canon/02-ai-ready-enterprise-architecture.md`
    - Data quality defines reasoning quality
@@ -74,6 +75,7 @@ The approved application appears in [Canon 01, section 7](canon/01-ai-foundation
    - Continuous knowledge synchronization
    - Data in motion and volatility
    - CDPs in the architecture
+   - [Governing the reuse of experience, correction, revocation and deletion](canon/02-ai-ready-enterprise-architecture.md#12-governing-the-reuse-of-experience)
 
 3. `canon/03-agentic-architecture-governed-delegation.md`
    - Chat vs. agent execution context
@@ -90,6 +92,7 @@ The approved application appears in [Canon 01, section 7](canon/01-ai-foundation
    - Model Gateway / Model Policy abstraction
    - Portable agency and retained institutional knowledge (November 20, 2026)
    - Closed-loop outcome feedback
+   - [Memory and the authority to act, procedure changes and acceptance tests](canon/03-agentic-architecture-governed-delegation.md#14-memory-and-the-authority-to-act)
    - Emerging Reference Architecture — Draft 0.1
 
 ## Working architectural theses

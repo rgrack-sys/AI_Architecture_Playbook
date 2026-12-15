@@ -1,12 +1,12 @@
 # What should an agent remember, and when may it use it again?
 
-**December 15, 2026 · Research and gap assessment · Pending author review**
+**December 15, 2026 · Research and gap assessment · [Author direction and canon integration](#canon-integration)**
 
 **Session request** — “do some research for me about the 4 types of memory ai/LLM need and tell me what is missing in my corpus and canon”
 
 **Finding.** The Playbook already explains much of how an agent uses information. Within memory design, the weakest area is how an agent should reuse experience. The missing decision comes between *this happened once* and *this should change what we do next time*. A record can support an audit, suggest a question, establish a fact or help improve a procedure. Each use requires its own justification.
 
-This note records the research, assessment and proposed tests. The author has made no new canon, syllabus or presentation decision in this session.
+The initial assessment below predates the follow-up decision. See [Canon integration](#canon-integration) for the current disposition.
 
 ## Start with a case from the corpus
 
@@ -115,3 +115,27 @@ These results motivate tests. They provide no enterprise incident rate or guaran
 ## Review scope
 
 The comparison uses [Playbook main at 93d1cb5](https://github.com/rgrack-sys/AI_Architecture_Playbook/tree/93d1cb58b5aee2733b5226a9934582de7d634ba6). I searched tracked text for memory, state, history, validity, retention, feedback, procedures and related terms, then checked the governing sections and examples in context. The three current canon papers define the baseline. The draft syllabus, notes, publishing material and scenario register illustrate coverage. Archived versions and backlog proposals carry no new approval. The gap findings apply to the reviewed material. They do not establish what may have been discussed elsewhere.
+
+---
+
+## Canon integration
+
+**December 15, 2026 · Follow-up decision.** The [original assessment](https://github.com/rgrack-sys/AI_Architecture_Playbook/blob/88ad45f7755ecd5aa004b2583a2f605031ed9107/notes/2026-12-15-agent-memory-gap-assessment.md) preceded this instruction from Richard.
+
+> add point 4 catch phrase and explanation to canon
+>
+> Makes sure the CoAlA memeorry classifications are in Canon
+>
+> next step is to fill the gaps you identified in Canon
+
+“Point 4” refers to the teaching unit in the conversation. Its exact wording appears in Canon 03. The earlier hypothetical example above remains part of the research record. The spelling of CoALA follows the paper.
+
+| Scope | Disposition |
+| --- | --- |
+| CoALA vocabulary | [Canon 01 §8](../ai-architecture-playbook-canon/canon/01-ai-foundations.md#8-the-four-coala-memory-functions) adopts the requested classification and distinguishes agent memory, process state and model context. |
+| Evidence, retention and reuse | [Canon 02 §12](../ai-architecture-playbook-canon/canon/02-ai-ready-enterprise-architecture.md#12-governing-the-reuse-of-experience) applies existing governance principles to case selection, conflicting evidence, derived knowledge, correction, revocation and deletion. |
+| Teaching unit and execution | [Canon 03 §14](../ai-architecture-playbook-canon/canon/03-agentic-architecture-governed-delegation.md#14-memory-and-the-authority-to-act) preserves the approved hook and explanation, then specifies the authority needed for changes and how to test the resulting behavior. |
+
+The hook, explanation and inclusion of CoALA were explicitly directed. The detailed rules and test cases are working-canon applications developed under the direction to fill the gaps. They answer [syllabus questions 5 and 9](https://github.com/rgrack-sys/AI_Architecture_Playbook/blob/88ad45f7755ecd5aa004b2583a2f605031ed9107/curriculum/ai-architecture-design-methodology-syllabus-v0.1.md#L2179-L2189) without revising the course or granting any agent new operating permissions.
+
+**Review record.** The source check covered CoALA §§4.1 and 6. Independent review challenged the distinction between memory and state, the danger of treating the four functions as mandatory stages, and whether the pickup example actually required perfect recall. The revised test gives the agent both conversations. A second challenge paired withdrawal with legitimate reauthorization so blanket refusal cannot pass. A shared event stream, late delivery, several summaries of one event, and bounded automatic updates test the limits of the rules. These are design reviews and acceptance criteria. No production agent was evaluated.

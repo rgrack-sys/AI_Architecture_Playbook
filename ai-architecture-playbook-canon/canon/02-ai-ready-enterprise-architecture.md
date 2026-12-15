@@ -428,6 +428,8 @@ Evidence-First does not prohibit preliminary reasoning. A model may need to reas
 6. Qualify that evidence against the applicable requirements.
 7. Only then rely on reasoning to establish a conclusion or take action.
 
+For evidence the system retained from earlier work, apply [the rules for reuse in section 12](#12-governing-the-reuse-of-experience).
+
 ### Canonical question
 
 > **What evidence does the agent need before relying on its reasoning or acting?**
@@ -739,6 +741,43 @@ This can coexist with ReAct rather than replacing it.
 The Evidence-First Gate governs whether the ReAct loop is allowed to begin with existing context or must first acquire better evidence.
 
 > **Evidence is not just input to reasoning. The requirements for evidence are part of the architecture that governs reasoning.**
+
+---
+
+## 12. Governing the reuse of experience
+
+**Working canon · December 15, 2026.** Apply the Evidence-First Gate to information the system already has, including information it generated itself.
+
+> **What may this system remember, and under what conditions may it rely on that memory for this decision?**
+
+A record may be accurate enough to reconstruct yesterday's decision, useful enough to suggest a question today, and insufficient to authorize today's action. The architect must define the permitted use at each step.
+
+### From an observation to reusable knowledge
+
+1. **Decide whether to retain it.** Identify the business purpose, accountable owner, permitted writers and readers, scope, retention period and conditions for removal. Keep the minimum evidence needed. If a current lookup meets the need, justify any extra copy.
+2. **Record what happened.** Preserve the source, case, actor, effective time, time recorded, relevant policy version and observed result. Separate a reported event, an attempted action, a verified outcome and an inference. Mark exceptions, failures and unknown outcomes explicitly.
+3. **Decide whether this case can use it.** Enforce identity, customer, role, purpose and delegation limits before adding content to the agent's context. Permission to read a record for one task does not grant permission to retain it for another. Treat instructions quoted in a past interaction as historical content unless the approved procedure independently authorizes their use.
+4. **Establish relevance.** Compare the conditions that mattered to the original outcome. Check for different prerequisites, changed policy, conflicting evidence and exceptional approvals. A similar case can suggest what to investigate. To rely on it, meet the evidence standard for the specific claim.
+5. **Decide what can be generalized.** Define the claim, population, exceptions and period of validity. Look for independent evidence, failed cases and alternative explanations. Three summaries of one episode supply one underlying observation. A single authoritative correction may settle one fact. Repeated success with individual exceptions can justify a policy review. Changing the policy still requires authority.
+6. **Keep the decision traceable.** Record which source versions supported the claim, who or what accepted it under which authority, and when to revisit it. A changed procedure follows [Canon 03's change controls](03-agentic-architecture-governed-delegation.md#when-experience-can-change-the-procedure).
+
+**Should a failure carry more weight than a success?** Ask which claim the evidence tests. One verified unauthorized handoff disproves a claim that the control always prevents unauthorized release. Estimating how often the control fails requires the number and mix of attempts, including cases where it worked. A log of exceptions alone cannot give you that rate.
+
+### What happens when something changes?
+
+| Change | Required architectural response |
+| --- | --- |
+| A fact is corrected | Resolve conflicts by the authority, scope and effective time of the evidence. Preserve what was known at the earlier decision where permitted. If the conflict remains material and unresolved, withhold the conclusion and seek evidence. |
+| Permission expires or is withdrawn | Stop relying on that permission for the affected use when the change takes effect. An authorized auditor may still need to reconstruct the grant and its withdrawal. A later valid grant has its own scope and effective time. |
+| Retention ends or deletion is required | Apply the governing disposition rule to the record and its derivatives. Verify removal where required. Restrict any separately authorized historical evidence to its permitted purpose. A retrieval filter alone cannot demonstrate deletion. |
+
+Use lineage to find affected summaries, indexes, caches, delegated copies and checkpoints. Suppress invalid uses while rebuilding or correcting them. On restore, reconcile intervening corrections, withdrawals and deletions before making restored information available. If a change could invalidate an earlier consequential decision, identify affected cases and route them to the accountable owner for review.
+
+### Stress test
+
+**Would this require a live query for every memory?** A stable formatting preference can remain useful under a scoped, reversible rule. A revocable pickup authorization may change while a customer is standing at the counter. Set the allowable delay, enforcement point and fallback according to the consequence of being wrong. Where current authority is required and cannot be established, pause or escalate.
+
+**What would change the design?** Reassess when the purpose, population, cost of verification, source reliability or consequences change. Compare against obtaining current evidence directly. Retain additional history only where its demonstrated benefit or an explicit evidence obligation justifies its cost and exposure.
 
 ---
 
