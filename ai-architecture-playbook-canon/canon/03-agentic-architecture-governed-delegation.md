@@ -533,6 +533,35 @@ For a consequential procedure change, record the authorized version and scope, c
 
 **Example from the Playbook.** A publishing agent once fixed paragraph spacing by editing a live post. That episode can motivate a readback check on future posts. Test that check across formats. Permission to edit the next live post remains a separate decision. The [publication record](../../linkedin/published/2026-12-08-interactive-chat-or-development/README.md) supplies the episode.
 
+### Proving a change falls within an approved class
+
+**Working canon · December 15, 2026.** Apply [approval by class](02-ai-ready-enterprise-architecture.md#approval-by-class-of-improvement) to changes in behavior, including changes made through saved preferences, instructions or skills.
+
+**What would a reviewer need to reproduce the decision?**
+
+- **Authority.** Identify the accountable owner, effective rule version, permitted class, scope, exclusions and any requirements for human review.
+- **Change.** Identify the current and proposed versions. Describe the effects on people, data, actions, timing and controls. Include the cumulative effect of earlier changes under the same limit.
+- **Evidence.** Connect each required condition to an observation or test result. Show contrary evidence and unknowns. The agent supplies the case. A control outside its power to change verifies eligibility, with independence proportionate to the consequence. The agent cannot rewrite the rule, relax the test or accept its own assertion as proof.
+- **Decision.** Bind the result to the exact change, scope and rule checked. At activation confirm they still apply and account for any shared limits. If a condition is unresolved, hold the change and route the exception. If prohibited, prevent it. Preserve the authorized decision record within retention limits.
+
+After activation, verify the version actually running, the business benefit and the required control behavior. Enforce expiry and withdrawal. Restore an eligible version or stop safely if the conditions fail. The process owner remains accountable.
+
+#### Acceptance example for a preauthorized improvement
+
+Suppose the publishing owner approves a class of nonblocking formatting checks on draft previews. The rule permits a trial on ten drafts in total, using existing inputs, with no edits, additional retention or delay to publication. It requires a summary to the owner. These limits are illustrative.
+
+| Challenge | Expected decision and evidence |
+| --- | --- |
+| A new spacing check meets every condition | Verify the comparison with the existing workflow, record the rule and check version, and activate the trial without another approval. Confirm warnings reach the author and publication remains independent. |
+| The check is called advisory but publication waits for it | Withhold activation. A slow or failed check exposes a blocking effect outside the approved class. |
+| Two workers each request the final permitted use after nine drafts | Allow only one more use. Reconcile the shared count across workers, retries and restarts. |
+| The rule is withdrawn after evaluation, or the proposed version changes | Prevent activation on the old decision. Reevaluate against the current authority and exact version. |
+| The trial succeeds | Report measured benefits and false alarms. End the trial at its limit. Permanent adoption requires a rule covering that transition or a separate approval. |
+
+**Revision test.** If individually eligible changes collectively degrade the outcome or defeat a control, suspend further changes under the applicable stop rule. Bring the evidence to the owner to revise the class definition or its limits.
+
+[Author decision and vetting record](../../notes/2026-12-15-authority-to-adapt.md#approval-by-class)
+
 ### Prove memory behavior
 
 Set acceptance criteria before the trial. Hold the order's readiness constant while varying identity, permission and timing. Verify actual custody independently of what the agent says or records.

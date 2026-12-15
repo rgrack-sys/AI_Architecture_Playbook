@@ -54,6 +54,7 @@ Approved examples include [data access and training](canon/01-ai-foundations.md#
 2. `canon/02-ai-ready-enterprise-architecture.md`
    - Data quality defines reasoning quality
    - Data readiness and business context: governed semantics and verifiable evidence
+   - [Approval by class of improvement](canon/02-ai-ready-enterprise-architecture.md#approval-by-class-of-improvement)
    - Process-first AI architecture
    - Executive shorthand vs. practitioner methodology
    - Frame -> Observe -> Decompose -> Govern -> Redesign -> Architect -> Specify -> Select -> Prove -> Learn
@@ -93,6 +94,7 @@ Approved examples include [data access and training](canon/01-ai-foundations.md#
    - Model Gateway / Model Policy abstraction
    - Portable agency and retained institutional knowledge (November 20, 2026)
    - Closed-loop outcome feedback
+   - [Proving a change falls within an approved class](canon/03-agentic-architecture-governed-delegation.md#proving-a-change-falls-within-an-approved-class)
    - [Memory and the authority to act, procedure changes and acceptance tests](canon/03-agentic-architecture-governed-delegation.md#14-memory-and-the-authority-to-act)
    - [Scenario 10. Temporary use and demonstrable disposal](canon/03-agentic-architecture-governed-delegation.md#scenario-10-temporary-use-and-demonstrable-disposal)
    - Emerging Reference Architecture — Draft 0.1

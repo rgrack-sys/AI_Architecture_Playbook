@@ -1,6 +1,6 @@
 # How much authority may an agent have to change its own behavior?
 
-**December 15, 2026 · Discussion record · Open question**
+**December 15, 2026 · Discussion record · [Accepted principle](#approval-by-class)**
 
 > OK - back to memory. Lets work through how much authority an agent should have to change its own behavior based on experience.
 
@@ -61,3 +61,15 @@ The missing mechanism connects the Learn step to the person authorized to change
 **Boundary case.** An owner authorizes advisory checks on ten drafts. The ten checks can run within that grant. Blocking publication and extending the trial both require their own basis. What conditions, if any, could the owner approve in advance for permanent adoption?
 
 The example and proposed enforcement mechanism remain open for discussion. No operating authority or canon change is recorded here.
+
+## Approval by class
+
+**December 15, 2026 · Richard’s decision**
+
+> Yes - that is exactly how we scale. The business has already approved that class of improvement through the governance rules. The agent needs to be able to prove the change falls within those boundaries. Vet this and add it to canon.
+
+This resolves the earlier question about satisfying step four. [Canon 02](../ai-architecture-playbook-canon/canon/02-ai-ready-enterprise-architecture.md#approval-by-class-of-improvement) places the applicable governance rules in business context and connects them to Richard’s four steps. [Canon 03](../ai-architecture-playbook-canon/canon/03-agentic-architecture-governed-delegation.md#proving-a-change-falls-within-an-approved-class) describes the evidence and enforcement required for an individual change.
+
+**Vetting.** The principle was checked against the Evidence-First Gate, verifier independence, the delegation contract and bounded autonomy. A blanket requirement to ask again defeats approval by class. Taking the agent’s label at face value permits an effective change of authority. The worked example tests both errors, concurrent consumption of a limit, stale decisions and an attempted extension beyond a trial. The control must evaluate actual effects against current rules. A qualifying change can proceed without a new human decision.
+
+The explicit approval covers the principle. The publishing limits and checks illustrate its application. They confer no operational permission. This was a design review, with no production trial.

@@ -174,3 +174,7 @@ The [follow-up decision and review record](notes/2026-12-15-agent-memory-gap-ass
 ## December 15, 2026 — Regulated information in task context
 
 [Review and acceptance](notes/2026-12-15-agent-memory-gap-assessment.md#disposition-review-and-acceptance) records the author instruction, regulatory limits and stress tests. Canon 02 §13 adds the teaching unit and disposition requirements. Canon 03 §14 adds scenario 10 to the nine earlier memory scenarios. Execution remains unverified.
+
+## December 15, 2026 — Approval by class of improvement
+
+[Author decision and design review](notes/2026-12-15-authority-to-adapt.md#approval-by-class) records how governance rules can satisfy the approval step. Canon 02 connects business context to the Learn step. Canon 03 specifies how to verify an individual change and tests the limits of the grant.

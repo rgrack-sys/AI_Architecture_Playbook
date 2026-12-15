@@ -37,6 +37,7 @@ The mathematics of statistics, machine learning, and AI can be extraordinarily p
 
 - **Data readiness** addresses whether information can be accessed and relied upon for the intended use: quality, identity, timeliness, lineage, security, and permissible use.
 - **Business context** specifies the meaning of that information within a defined process and decision: business terms, state, relationships, applicable rules, exceptions, and the outcome being evaluated.
+- **Governance of adaptation** belongs in the business context. Identify the rule that governs changes to this process, including when standing approval applies and when a human must decide. See [approval by class](#approval-by-class-of-improvement).
 - **Governed semantics** connect the source representation to business meaning through accountable definitions, transformation rules, versioning, and stewardship. They need not require a separately deployed semantic database.
 - **Verifiable evidence** ties consequential claims and state transitions back to authoritative records, observations, and the organization's defined evidence standards.
 - **AI readiness** is evaluated for a specified use case or decision, not declared solely because a dataset or platform passes a generic readiness checklist.
@@ -393,6 +394,27 @@ Operational outcomes become new evidence.
 Observe what happened, update state and knowledge, compare results to the intended outcome, and refine the process, controls, evidence strategy, architecture, or technology as needed.
 
 The methodology is therefore closed-loop rather than a one-time design exercise.
+
+#### Approval by class of improvement
+
+**Working canon · December 15, 2026**
+
+> **The organization defines the boundaries of adaptation. Architecture makes those boundaries enforceable.**
+
+**Let me explain why I say that.**
+
+The business can approve a class of improvements in advance through its governance rules. **The agent must prove that the specific change falls within those boundaries.** When the applicable rule covers the change and the required checks pass, that prior decision satisfies the approval step. The business can scale improvement without asking a person to make the same decision repeatedly.
+
+The accountable business owner defines the permitted effects, exclusions, evidence standard, limits, duration and conditions for intervention. The business context identifies the rule and version applicable to this actor, process, jurisdiction and proposed effect. The harness and responsible domain enforce it. A prediction of high benefit supplies evidence for a proposal. It confers no authority.
+
+Apply Richard’s four steps before changing the process.
+
+1. **Detect the need.** Identify the problem, affected cases and current procedure. Distinguish recurring patterns from isolated exceptions.
+2. **Quantify the impact.** Compare doing nothing with making the change. Separate measured frequency and consequences from projected benefits. Include false alarms, disruption, review effort, cost and uncertainty.
+3. **Inform the humans.** Follow the rule for who needs to know, when and how. Give the owner a concise case for the change with evidence available on demand. Consolidate routine notices where permitted. Escalate urgent exceptions through the designated channel.
+4. **Get approved.** Demonstrate that a current standing approval covers the change or obtain the required case-specific decision before acting. A notification or silence cannot supply a missing approval. Respect explicit prohibitions.
+
+Governance decides which changes require human review and which require only reporting. If a rule requires judgment that the system cannot establish from the evidence, route the decision to the authorized reviewer. See [how to prove a change qualifies](03-agentic-architecture-governed-delegation.md#proving-a-change-falls-within-an-approved-class).
 
 ### Canonical methodology thesis
 
