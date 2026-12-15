@@ -2,7 +2,7 @@
 
 **Spencer Johnson, M.D. · G. P. Putnam’s Sons, 1998**
 
-Reading note · December 15, 2026 · Requested synopsis for the AI Architecture Playbook. Canon and presentation materials remain unchanged.
+Reading note and discussion · December 15, 2026 · The [canon decision and review](#canon-decision-and-review) records the scope of the subsequent approval. Earlier discussion statuses are preserved as history.
 
 ## Synopsis
 
@@ -142,3 +142,46 @@ Hem and Haw may both pay the first bill if they can. Haw’s test is whether he 
 **Boundary case.** If Haw used AI to build an ordinary shipping rule that runs independently, a price shock may affect future changes while today’s orders keep moving. If each shipment requires the supplier’s live inference, the supplier can affect every order. Test both ongoing execution and the ability to repair the system after the next change.
 
 **Question for discussion.** How much of the apparent saving came from doing the work more efficiently, and how much came from giving up the ability to do it another way?
+
+## Canon decision and review
+
+**December 15, 2026 · Accepted for [Canon 03](../ai-architecture-playbook-canon/canon/03-agentic-architecture-governed-delegation.md#who-is-holding-my-cheese-hostage)**
+
+**Richard’s instruction**
+
+> Lets vet this and add it to canon. I want to keep “Who is holding my cheese hostage?” as the hook and “Never surrender the capability to replace the capability you rent” as the principle.  retain that last question you posed as a counter to my hostage question as well
+
+**Counterquestion retained at Richard’s request**
+
+> Did we voluntarily give them our cheese, fire the people who knew how to make it, and agree to rent it back?
+
+Richard supplied the hook. The assistant proposed the principle and counterquestion in the discussion, and Richard selected both for retention. The three lines form one Playbook teaching unit. They come from this discussion, which extends Spencer Johnson’s parable.
+
+This decision supersedes the pending status of the replacement principle and drill above. The synopsis, hypothetical prices and wider predictions about the labor market remain supporting discussion. The review tested the argument against counterexamples. No enterprise recovery exercise was performed.
+
+### What the review changed
+
+The [existing portability test](../ai-architecture-playbook-canon/canon/03-agentic-architecture-governed-delegation.md#acceptance-test-vendor-exit--relocation-drill) already covers recovery time, cost and provider loss. The extension changes who takes the test, requires a funded transition and separates losing access from losing the ability to afford continued use.
+
+| Challenge | Decision |
+| --- | --- |
+| A small firm could never reproduce the rented model. Would this prohibit using it? | Test the business obligation. Another process may meet it. For a unique critical service with no substitute, disclose the exposure and record the decision. Retiring an optional feature settles a different question from replacing it. |
+| Sniff and Scurry passed the last drill. Why repeat it? | Their success describes the former team. Test the people who will remain, including whether they can change a rule and judge the result without the departing experts or the incumbent AI. |
+| The new supplier has a different name. Is that enough? | Trace the dependencies used in operation, migration and verification. A shared upstream model can disable both offers. An alternative that needs the incumbent to build or grade it cannot establish independent recovery. |
+| A price cap or a spending limit protects the budget. Does it protect customers? | A capped rate can buy time. A spending limit can stop work. Demonstrate what happens to orders still in progress and who can authorize the transition. |
+| Is every dependency a hostage situation? | No. The hook challenges the buyer’s choices. Supplier misconduct, a universal increase in production cost, unprecedented market power and a particular price increase are outside the accepted claim. |
+
+### Worked check for the shipping desk
+
+Illustrative assumptions only. Start with an empty queue. Each day 100 orders arrive and a manual team can process 80. The owner permits at most 100 outstanding orders at close of business. After five days the queue reaches 100. A sixth day of manual processing leaves 120 and fails the test, even if the team can afford another month of manual work. If a replacement takes over at the start of day six and processes 125 orders per day, the extra 25 daily completions clear the backlog in four days. Verify order age, exceptions, duplicate prevention and the recovery deadline separately.
+
+For the price exercise above, a $1,000 monthly bill becomes $100,000 at 100× or $1,000,000 at 1,000×, holding use constant. With monthly prepayment and $50,000 available, neither first payment is affordable. A technically successful migration that requires even one such payment fails under those assumptions. Test the actual contract, payment schedule, available funds and fallbacks before drawing conclusions about a real service.
+
+### Evidence and limits of the analogy
+
+- [NIST AI 600-1, GOVERN 6.2, actions GV-6.2-001 and GV-6.2-003](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf#page=25) supports identifying dependence and fallbacks, assigning responsibility and rehearsing third-party AI incident plans.
+- [UK Competition and Markets Authority, AI Foundation Models technical update, §§3.49–3.55](https://assets.publishing.service.gov.uk/media/661e5a4c7469198185bd3d62/AI_Foundation_Models_technical_update_report.pdf#page=56) connects switching costs to buyer choice and competitive pressure. The [hold-up problem](https://lawreview.uchicago.edu/online-archive/renegotiation-design-contract) explains why the buyer’s alternatives matter when renegotiating.
+- [UK Government Digital Service, Managing technical lock-in in the cloud](https://www.gov.uk/guidance/managing-technical-lock-in-in-the-cloud) identifies the skills a buyer retains as a factor in dependence and recognizes benefits from managed services.
+- [Financial Stability Board, third-party risk toolkit, §3.7](https://www.fsb.org/uploads/P041223-1.pdf#page=32) distinguishes short-term continuity from an orderly exit and examines the cost of rapid substitution. This is a comparison with financial-sector practice.
+
+The staffing constraint, funding test and separate verdicts are Playbook design choices. Revisit them if drills show that the tests miss a material dependency or the cost of maintaining a particular fallback exceeds the benefit for the obligations at stake.

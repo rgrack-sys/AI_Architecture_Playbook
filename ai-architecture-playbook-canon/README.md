@@ -92,7 +92,8 @@ Approved examples include [data access and training](canon/01-ai-foundations.md#
    - Delegation Contract
    - Domain-owned execution
    - Model Gateway / Model Policy abstraction
-   - Portable agency and retained institutional knowledge (November 20, 2026)
+   - [Portable agency and retained institutional knowledge](canon/03-agentic-architecture-governed-delegation.md#november-20-2026--portable-agency-and-retained-institutional-knowledge) (November 20, 2026)
+   - [Who is holding my cheese hostage?](canon/03-agentic-architecture-governed-delegation.md#who-is-holding-my-cheese-hostage) — supplier dependence, retained expertise and the cost of leaving (December 15, 2026)
    - Closed-loop outcome feedback
    - [Proving a change falls within an approved class](canon/03-agentic-architecture-governed-delegation.md#proving-a-change-falls-within-an-approved-class)
    - [Memory and the authority to act, procedure changes and acceptance tests](canon/03-agentic-architecture-governed-delegation.md#14-memory-and-the-authority-to-act)
@@ -114,3 +115,7 @@ Approved examples include [data access and training](canon/01-ai-foundations.md#
 > The fact that we can call an AI model doesn't mean we should.
 
 > **An agent's intelligence may be rented. Its business logic, operating state, and institutional knowledge must remain portable.** (See Canon 03, November 20, 2026: vendor-exit / relocation drill.)
+
+> **Never surrender the capability to replace the capability you rent**
+
+See [the hook, counterquestion and two exit exercises](canon/03-agentic-architecture-governed-delegation.md#who-is-holding-my-cheese-hostage) in Canon 03.

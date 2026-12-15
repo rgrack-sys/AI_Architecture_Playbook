@@ -178,3 +178,7 @@ The [follow-up decision and review record](notes/2026-12-15-agent-memory-gap-ass
 ## December 15, 2026 — Approval by class of improvement
 
 [Author decision and design review](notes/2026-12-15-authority-to-adapt.md#approval-by-class) records how governance rules can satisfy the approval step. Canon 02 connects business context to the Learn step. Canon 03 specifies how to verify an individual change and tests the limits of the grant.
+
+## December 15, 2026 — Who is holding my cheese hostage?
+
+[Canon 03](ai-architecture-playbook-canon/canon/03-agentic-architecture-governed-delegation.md#who-is-holding-my-cheese-hostage) pairs the hook and counterquestion with the principle of retaining the ability to replace a rented capability. The [decision and review](notes/2026-12-15-who-moved-my-cheese.md#canon-decision-and-review) records the author’s instruction, supporting sources and limits. The two exercises specify how to test loss of access and unaffordable pricing. No operational drill was run.

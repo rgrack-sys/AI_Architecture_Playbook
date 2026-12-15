@@ -887,6 +887,8 @@ For every consequential workflow, ask explicitly: **Who is accountable for the a
 
 ### Acceptance test: vendor-exit / relocation drill
 
+For critical functions, pair this technical exercise with [the test for the people who remain](#can-the-people-who-remain-make-the-switch).
+
 1. Remove access to the managed agent/orchestrator in a controlled test environment; keep only retained, authorized exports, repositories, credentials, and infrastructure definitions.
 2. Reconstruct the workflow on a different execution environment or substitute provider, without relying on undisclosed platform memory or proprietary behavior.
 3. Restore representative task state and evidence, then execute an end-to-end scenario including an approval boundary, an exception or timeout, recovery, and independently verified outcome.
@@ -901,3 +903,42 @@ For every consequential workflow, ask explicitly: **Who is accountable for the a
 - **Failure modes:** Prompts that cannot be reconstructed; exportable data missing execution semantics; hidden approvals or schedules; credentials tied to one service; incomplete event history; and a replacement agent that runs but cannot verify the intended outcomes.
 - **Skeptical review question:** If the vendor disables access or sharply changes price tomorrow, which critical functions and knowledge can we recover and run, how quickly, and with what verified loss?
 - **Revision condition:** Reassess the required degree of portability when the system's criticality, vendor assurances, portability standards, costs, or available alternatives change. Portability is a measured capability, not a promise of zero-cost seamless substitution.
+
+### Who is holding my cheese hostage?
+
+**Working canon · December 15, 2026 · Retaining the ability to replace a supplier**
+
+> **Let me explain why I say that.**
+
+Imagine an enterprise version of Spencer Johnson’s *Who Moved My Cheese?* Hem and Haw know what the business needs and why. With AI they can do the work themselves. They let Sniff and Scurry go. Then the supplier changes the price. Hem and Haw know exactly what needs to happen tomorrow morning. Who can make it happen if they say no?
+
+**The counterquestion**
+
+> **Did we voluntarily give them our cheese, fire the people who knew how to make it, and agree to rent it back?**
+
+**The principle**
+
+> **Never surrender the capability to replace the capability you rent**
+
+The first transfer of power is easy to see. The people who know the business can act without waiting for a specialist. The second can go unnoticed. If those specialists were the last people who could operate the process independently, qualify an alternative or repair it, the supplier now has more leverage. A team can gain autonomy while the enterprise loses the ability to walk away.
+
+For a critical function, retain the people, knowledge, authority, operating state and funding needed to deliver and verify the minimum business outcome another way. A different supplier, ordinary software or a staffed manual process can qualify. The obligation is to sustain the service level the business requires. Keeping a duplicate model or every former position may be unnecessary.
+
+Consider the shipping desk. If Haw uses AI to write a rule that sends a notice when the carrier takes possession, the rule can keep running after access ends. Can anyone still fix it when the carrier changes its event format? If every shipment needs a live model call, the first missed notice could happen today. Test both operation and repair.
+
+#### Can the people who remain make the switch?
+
+Extend the [vendor-exit drill](#acceptance-test-vendor-exit--relocation-drill) before retiring a critical internal capability or making a critical process dependent on a supplier. In a controlled exercise, use only the people and contracted support who will remain. Departing specialists may transfer knowledge beforehand. They sit out the test.
+
+**Who is accountable for the activity and its outcome?** Name the accountable business owner, the person authorized to switch and an independent verifier. Before the exercise, agree on minimum service and volume, required controls, maximum interruption, tolerable loss, backlog limits, recovery deadlines and funds available when payments fall due.
+
+| Exercise | What the team must demonstrate |
+| --- | --- |
+| Access disappears | Without the incumbent service, recover work in progress, process new work and handle an exception. Adapt to a changed input without using the incumbent AI to build or grade the solution. Check whether the alternative shares the failed dependency. Use independent evidence to verify outcomes and controls. |
+| The service still works, but the enterprise cannot afford the new price | Simulate a price shock. Identify the last payment, who can authorize it and when dependence ends. Include overlap, migration, support and backlog recovery. Show that cash covers each step and the replacement remains affordable. |
+
+For each exercise, record who did the work, elapsed time, costs, backlog and independent checks. Score each separately. A pass requires evidence that the team met the agreed limits, reconciled outstanding work and preserved the required controls. A manual fallback that buys ten days cannot cover a 90-day migration on its own. A second provider that depends on the same unavailable service fails the outage test. Repeat after material changes to staffing, provider terms, dependencies or business obligations.
+
+**What if no viable substitute exists?** An optional feature may be retired once outstanding commitments are resolved. For a critical function, record the gap, consequences, contingency, accountable executive’s decision and review date. Risk acceptance cannot turn a failed or untested exit into a pass.
+
+[Author decision, evidence and counterexamples](../../notes/2026-12-15-who-moved-my-cheese.md#canon-decision-and-review)
