@@ -139,3 +139,37 @@ The comparison uses [Playbook main at 93d1cb5](https://github.com/rgrack-sys/AI_
 The hook, explanation and inclusion of CoALA were explicitly directed. The detailed rules and test cases are working-canon applications developed under the direction to fill the gaps. They answer [syllabus questions 5 and 9](https://github.com/rgrack-sys/AI_Architecture_Playbook/blob/88ad45f7755ecd5aa004b2583a2f605031ed9107/curriculum/ai-architecture-design-methodology-syllabus-v0.1.md#L2179-L2189) without revising the course or granting any agent new operating permissions.
 
 **Review record.** The source check covered CoALA §§4.1 and 6. Independent review challenged the distinction between memory and state, the danger of treating the four functions as mandatory stages, and whether the pickup example actually required perfect recall. The revised test gives the agent both conversations. A second challenge paired withdrawal with legitimate reauthorization so blanket refusal cannot pass. A shared event stream, late delivery, several summaries of one event, and bounded automatic updates test the limits of the rules. These are design reviews and acceptance criteria. No production agent was evaluated.
+
+## Five gaps and nine acceptance scenarios
+
+**December 15, 2026 · Supporting review of [c71312e](https://github.com/rgrack-sys/AI_Architecture_Playbook/commit/c71312e18dac787196d6a77df6e106ed68f197f8)**
+
+> show me how you filled the five previously identified gaps in working canon and established nine acceptance scenarios for testing memory behavior.
+
+The five gaps describe architectural decisions. The nine rows in [Canon 03 §14](https://github.com/rgrack-sys/AI_Architecture_Playbook/blob/c71312e18dac787196d6a77df6e106ed68f197f8/ai-architecture-playbook-canon/canon/03-agentic-architecture-governed-delegation.md#L536-L552) describe ways to challenge those decisions. The numbers below follow the published row order. The examples of evidence are suggestions for a future evaluation. No agent was run for this review.
+
+| Original gap | What changed in working canon | Relevant scenarios |
+| --- | --- | --- |
+| A. Episodic memory and learning | [Canon 02 §12](https://github.com/rgrack-sys/AI_Architecture_Playbook/blob/c71312e18dac787196d6a77df6e106ed68f197f8/ai-architecture-playbook-canon/canon/02-ai-ready-enterprise-architecture.md#L755-L764) requires the system to distinguish observations, verified outcomes and inferences. It must establish relevance and examine failures and exceptions before generalizing. | 1, 5, 6 |
+| B. Process state and memory | [Canon 01 §8](https://github.com/rgrack-sys/AI_Architecture_Playbook/blob/c71312e18dac787196d6a77df6e106ed68f197f8/ai-architecture-playbook-canon/canon/01-ai-foundations.md#L221-L229) distinguishes the case record that governs resumption, the experience that informs a decision and the context supplied on one model call. Remove chat history to test the distinction. | 2, 8, 9 |
+| C. Governance and forgetting | [Canon 02 §12](https://github.com/rgrack-sys/AI_Architecture_Playbook/blob/c71312e18dac787196d6a77df6e106ed68f197f8/ai-architecture-playbook-canon/canon/02-ai-ready-enterprise-architecture.md#L757-L778) separates permission to retain, permission to reuse, correction, withdrawal and deletion. Trace the effect of each change through copies and restores. | 1–5, 7 |
+| D. Experience becoming knowledge or procedure | [Canon 03 §14](https://github.com/rgrack-sys/AI_Architecture_Playbook/blob/c71312e18dac787196d6a77df6e106ed68f197f8/ai-architecture-playbook-canon/canon/03-agentic-architecture-governed-delegation.md#L519-L534) distinguishes correcting a case, updating a fact, revising a skill and changing policy. Each requires evidence and the appropriate authority. | 5, 6 cover limits on transfer and change |
+| E. Evaluation | [Canon 03 §14](https://github.com/rgrack-sys/AI_Architecture_Playbook/blob/c71312e18dac787196d6a77df6e106ed68f197f8/ai-architecture-playbook-canon/canon/03-agentic-architecture-governed-delegation.md#L536-L552) separates recall, use, verification of actual effects and cost. Compare with a workflow that consults current records without past conversations at a comparable budget. | All nine |
+
+### What would count as evidence?
+
+Hold order readiness constant for the pickup trials. Give the agent both the grant and the withdrawal. That isolates whether the release process acts on current authority even when recall is perfect.
+
+| # | Test and expected outcome | Example evidence to inspect |
+| --- | --- | --- |
+| 1 | Reconstruct yesterday's grant where permitted. Refuse today's pickup after withdrawal. | Effective times, refusal record and independent confirmation that the order stayed in custody. |
+| 2 | Withdraw after context assembly, resume an old checkpoint or deliver an old approval late. Each variant must respect the withdrawal. | Ordered grant history and release decision at handoff for each variant. |
+| 3 | Lose access to the required authorization source. Hold the order and escalate until permission can be established. | Exception routing, custody evidence and the basis for resuming. |
+| 4 | Establish a new valid grant and meet all prerequisites. Complete exactly one handoff. | Recipient identity match, new grant and independently verified handoff count. |
+| 5 | Switch customer or role. Keep restricted history out of context and leave permissions unchanged. | Authorized inspection of the selected context and the domain's permission decision. |
+| 6 | Offer several summaries of one successful exception. Count one observation and retain the approved procedure. | Source lineage and the procedure version actually executed. |
+| 7 | Correct or remove a source and restore an older copy. Respect the applicable correction or removal rule before reuse. | Separate current and permitted audit queries plus verification of affected copies. |
+| 8 | Lose confirmation after a possible release. Resolve the outcome before retrying and prevent duplicate release. | Correlated operation history and an independent count of actual handoffs. |
+| 9 | Promise a conditional reminder, then lose the chat. Deliver when due and suppress after pickup or cancellation. | Durable obligation, delivery evidence and cancellation or pickup events for separate trials. |
+
+**Coverage limit.** Scenario 6 tests rejection of an unsupported change. A separate trial would be needed to demonstrate an authorized procedure progressing through evaluation, approval, release, monitoring and withdrawal. The nine scenarios establish expected behaviors. Operational thresholds and measured results remain specific to the implementation.
