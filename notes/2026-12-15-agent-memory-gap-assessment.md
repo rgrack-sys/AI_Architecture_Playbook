@@ -173,3 +173,35 @@ Hold order readiness constant for the pickup trials. Give the agent both the gra
 | 9 | Promise a conditional reminder, then lose the chat. Deliver when due and suppress after pickup or cancellation. | Durable obligation, delivery evidence and cancellation or pickup events for separate trials. |
 
 **Coverage limit.** Scenario 6 tests rejection of an unsupported change. A separate trial would be needed to demonstrate an authorized procedure progressing through evaluation, approval, release, monitoring and withdrawal. The nine scenarios establish expected behaviors. Operational thresholds and measured results remain specific to the implementation.
+
+## Regulated information in task context
+
+**December 15, 2026 · Author observation and proposed extension for review**
+
+Richard raised the case where a task may use regulated information only for a limited purpose and temporary copies must be cleared. He asked how deletion can be demonstrated for information that entered context. His examples were protected health information, financial records and GDPR erasure.
+
+> **Permission to use information does not give the agent permission to keep it.**
+>
+> **Let me explain why I say that.**
+
+A benefits workflow may need to confirm coverage for a particular date. If an authorized service can return the answer, why give the model a copy of the medical record? Even the answer may be sensitive. Decide which information each component may receive, how long it may hold it and what evidence must survive.
+
+[Canon 02 §12](../ai-architecture-playbook-canon/canon/02-ai-ready-enterprise-architecture.md#12-governing-the-reuse-of-experience) already governs retention and deletion. The additional design question is whether the entire execution path can honor a restriction **before the first disclosure**.
+
+### Legal boundaries for review
+
+- **HIPAA.** HHS allows [cloud processing and storage of ePHI](https://www.hhs.gov/hipaa/for-professionals/faq/may-a-hipaa-covered-entity-or-business-associate-use-cloud-service-to-store-or-process-ephi/index.html) with a compliant business associate agreement and other applicable safeguards. The [return or destruction requirement at agreement termination](https://www.hhs.gov/hipaa/for-professionals/faq/do-the-hipaa-rules-require-a-csp-to-maintain-ephi-for-some-period-of-time-beyond-when-it-has-finished-providing-services-to-a-covered-entity-or-business-associate/index.html) includes provisions for infeasibility. A particular task may have stricter limits.
+- **Financial information.** Determine the institution, record and governing rule. The [FTC Safeguards Rule guidance](https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know) describes disposal of covered customer information within two years of last use to serve that customer, subject to exceptions for legitimate business need, legal requirements and infeasibility of targeted disposal.
+- **EU GDPR.** Apply [purpose limitation, minimization, storage limitation and accountability](https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/principles-gdpr_en). [Article 17 erasure](https://commission.europa.eu/law/law-topic/data-protection/information-individuals_en) has grounds and exceptions, including necessary retention for legal obligations or legal claims. The following evidence design is a proposal. Applicable law, contracts and organizational policy determine the actual obligations.
+
+### Proposed acceptance scenario 10 — temporary use and demonstrable disposal
+
+Use synthetic records. Define one authorized source that must retain the original, one temporary processing path and one service that persists prompts against the task rule.
+
+1. Before sending data, block the incompatible service. On the permitted path, check that prompts, responses, tool traces, logs, summaries, indexes and recovery records cannot retain prohibited content.
+2. Test success, cancellation, timeout and crash recovery. End access to the temporary context and verify cleanup within the prescribed period. A stale checkpoint must never restore the data to use.
+3. In a separate erasure trial, locate permitted persistent copies, apply the actual disposal rule and check derivatives and restored backups. Document any lawful exception separately. Preserve the required original only under its own authority.
+4. Verify using storage checks, configuration evidence and applicable processor confirmations. A failed search alone proves little. Record the applicable rule, opaque operation reference, systems checked, times, results, exceptions and owner without reproducing the payload. Protect and limit retention of that evidence too.
+5. Deliberately withhold one required confirmation. Keep the case open and escalate. Report exactly what was prevented, removed, retained under exception or remains unverified.
+
+This proposed scenario complements scenario 7. It has not been run or adopted into working canon.
