@@ -145,3 +145,28 @@ Do not interpret the absence of a capability as a deficiency without a business 
 **Targeted reconciliation:** The new choice framework supports the existing requirements-first technology-selection principle in Canon 02 and the vendor-exit/relocation and price-shock tests in Canon 03. Deliberate risk acceptance is not proof of substitutability. Independent execution does not eliminate all supplier dependencies. The review uses previously recorded conceptual counterexamples; no operational experiment or comprehensive canon-wide requalification has yet been performed. Curriculum and presentation files are unchanged.
 
 The author requested periodic review but did not specify a frequency; a monthly default is proposed as a practical initial cadence given the current volume of canon additions. The review is not a gate on every addition, and findings should be submitted for author disposition before changing approved principles.
+
+## Applying the principle to our own canon review architecture
+
+**Author challenge · December 16, 2026**
+
+> should the periodic review be an agent or a skill or an automation. 
+> keep in mind the canon we just created“Never surrender the capability to replace the capability you rent"
+> i rent you, so i need to architect as if i might need to replace you
+
+**Proposed design, not an implemented or approved architecture:** Schedule deterministically; invoke a replaceable reasoning agent; execute a portable, version-controlled review skill within an independently controlled harness. Git retains the governing canon, methodology, state and review history. The current ChatGPT scheduled task is an initial invocation mechanism, not the sole authoritative definition or proven replacement capability.
+
+| Responsibility | Proposed owner |
+| --- | --- |
+| Trigger and schedule | Replaceable deterministic scheduler, initially ChatGPT automation; target Linux systemd timer or equivalent |
+| Review methodology | Platform-neutral instructions, review policy, findings schema and acceptance fixtures in Git; provider-specific skill wrapper is an adapter |
+| Reasoning | Replaceable agent and model via an adapter, grounded against a pinned canon revision |
+| Controls | Independently controlled harness for read/write scope, execution budgets, evidence, verification and human disposition |
+| Persistent state | Git repository, dated findings, approval records and source revision |
+| Accountability | Richard; agent proposes findings, never silently changes canon |
+
+Use deterministic checks where possible (file inventory, broken links, schema and version consistency); reasoning for substantive contradictions and evidence review. Independently executing the review workflow does not imply independently operating a model. Hosted model execution can be retained while the orchestration, skill and data are controlled locally. No present business justification for reproducing a foundation model.
+
+Proposed repository paths: `skills/canon-requalification/` (SKILL.md, review policy, schema and acceptance fixtures), `src/canon_reviewer/` (harness, model adapter and runner), `reviews/`, `tests/`, `deploy/`. Follow project bootstrap and existing repository conventions before implementation. Target Hugo-1 with manual invocation and a replaceable scheduler.
+
+**Exit qualification:** simulate loss of incumbent OpenAI access; without that service, retrieve current canon and review methodology, invoke a qualified substitute, produce findings against the same evidence/acceptance contract, and preserve governance and review history. Verify outcomes within agreed cost and time limits. This is a proposed test, not executed evidence. The recurring ChatGPT task remains active; no portable runtime, skill, local timer or actual provider substitution has yet been implemented or qualified. Do not represent this design note as implementation.
