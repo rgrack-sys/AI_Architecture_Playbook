@@ -182,3 +182,7 @@ The [follow-up decision and review record](notes/2026-12-15-agent-memory-gap-ass
 ## December 15, 2026 — Who is holding my cheese hostage?
 
 [Canon 03](ai-architecture-playbook-canon/canon/03-agentic-architecture-governed-delegation.md#who-is-holding-my-cheese-hostage) pairs the hook and counterquestion with the principle of retaining the ability to replace a rented capability. The [decision and review](notes/2026-12-15-who-moved-my-cheese.md#canon-decision-and-review) records the author’s instruction, supporting sources and limits. The two exercises specify how to test loss of access and unaffordable pricing. No operational drill was run.
+
+## December 16, 2026 — Four Levels of Enterprise Model Independence
+
+[Framework candidate and session record](notes/2026-12-16-four-levels-of-enterprise-model-independence.md) preserves the author-requested four-level classification (Access, Substitution, Execution, Reproduction), discussion of closed versus open weights, relationship to the existing vendor-exit principle, and deferred vetting questions. Preservation requested; not yet approved canon. No canon, curriculum or presentation files changed.
