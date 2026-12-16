@@ -170,3 +170,40 @@ Use deterministic checks where possible (file inventory, broken links, schema an
 Proposed repository paths: `skills/canon-requalification/` (SKILL.md, review policy, schema and acceptance fixtures), `src/canon_reviewer/` (harness, model adapter and runner), `reviews/`, `tests/`, `deploy/`. Follow project bootstrap and existing repository conventions before implementation. Target Hugo-1 with manual invocation and a replaceable scheduler.
 
 **Exit qualification:** simulate loss of incumbent OpenAI access; without that service, retrieve current canon and review methodology, invoke a qualified substitute, produce findings against the same evidence/acceptance contract, and preserve governance and review history. Verify outcomes within agreed cost and time limits. This is a proposed test, not executed evidence. The recurring ChatGPT task remains active; no portable runtime, skill, local timer or actual provider substitution has yet been implemented or qualified. Do not represent this design note as implementation.
+
+## Initial exit qualification assessment
+
+**Date:** December 16, 2026  
+**Author direction:**
+
+> "Rent the intelligence. Retain the process" 
+> treat this as canon
+
+The author asked five qualification questions. Canon 03 now adopts the exact catchphrase and accompanying explanation. This assessment is a documentary baseline and gap analysis, not an executed provider-exit exercise or full canon requalification.
+
+**Reviewed repository revision:** `cec5bf2718a9f5620bb38a4fb5e486112017f188`. The recursive tree was complete; all three current indexed canonical papers, the canon index, harness definition, two archived canon snapshots, discussion record, artifact inventory and Git workflow were fetched by that revision and their returned blob identities matched the tree. A direct Git command from the current workspace failed TLS certificate validation; the readback used the authorized GitHub connector. Independent recovery from Hugo-1 or Windows and reconciliation of every historical approved conversation remain unverified.
+
+| Exit question | Status | Evidence and gap |
+| --- | --- | --- |
+| Recover every approved canonical document? | Partial | All indexed current canonical papers and known archived canon snapshots were retrieved and verified by blob identity. Completeness against all historical approvals and recovery without ChatGPT have not been demonstrated. |
+| Recover the review methodology and historical findings? | Partial | Canon index contains the review policy; dated notes and prior stress tests are tracked. Scheduled review is active but its recorded run history is empty. No recurring-review output exists in that history yet. No separate portable execution skill or findings schema is present in the inspected Git tree. |
+| Invoke a different model to perform the review? | Not demonstrated | No qualified alternative-provider invocation path or execution test for this workload was evidenced. A second model hosted by the incumbent is not proof of independence from the incumbent. |
+| Produce findings against the same evidence and acceptance requirements? | Not demonstrated | Documented policy exists; a version-pinned input/output contract, shared acceptance fixtures and independent comparative validation of actual runs have not been established for this review. Identical prose is not necessary. |
+| Preserve governance and approval? | Partial | Canon and approval authority are documented; no separately enforced review-agent write boundary or independent approval enforcement for this workflow is implemented or tested. |
+
+**Overall:** Access to the current review service is established; independent substitution of the review capability is not qualified. Future engineering should recover the canon without the incumbent, package the portable methodology and evidence contract, qualify a different model/provider, verify equivalent outcomes, and enforce the separation of review and approval authority.
+
+### Incumbent invocation configuration snapshot
+
+Preserve the scheduled task's operational instructions outside the provider as a reconstruction aid; this is not a portable runner or evidence of independent execution.
+
+- Title: Canon Requalification
+- Scheduling: first Monday monthly, flexible morning, America/Los_Angeles
+- First recorded scheduled run: January 4, 2027, 8:00 AM Pacific
+- Status when examined: active; no recorded runs
+
+Exact instruction at inspection:
+
+> Conduct a periodic whole-canon requalification of Richard Grack’s AI Architecture Playbook at https://github.com/rgrack-sys/AI_Architecture_Playbook. Read the current default branch, GIT-WORKFLOW.md, ai-architecture-playbook-canon/README.md (particularly Periodic canon requalification), all current canonical papers and relevant supporting evidence, curriculum, presentations and talk tracks. Identify the exact reviewed Git revision and inventory the scope. Assess contradictory principles, obsolete assumptions, logical inconsistencies, terminology drift, evidence weaknesses, exceptions and teaching/methodology alignment. Distinguish true discrepancies from different scope, intentional teaching shorthand or business risk boundaries. For each finding give precise file/section references, evidence, impact, proposed resolution and uncertainties; do not invent findings. Research externally where needed to verify changing technical claims. Preserve a dated review report in the repository, following the Git workflow, and verify publication; report any unavailable scope or access problem. Give Richard a concise findings summary and requests for decisions. Do not silently revise approved canon or publish new canon without author disposition; this recurring assessment does not mean every individual addition requires a whole-canon review. If no findings, record and report that outcome.
+
+The scheduled task remains active and unchanged. The existing canon policy is authoritative over this invocation snapshot. No local execution or alternative provider was qualified.

@@ -971,3 +971,21 @@ Assess independence relative to the particular supplier, service, model, workloa
 **Revision condition.** Reassess choices after changes to business criticality, costs, licensing, infrastructure, supplier terms, qualified alternatives or retained expertise. Developing a model may be necessary for some enterprises and wasteful for others; do not assume greater technical independence is inherently superior.
 
 [Author decision, original hierarchy, counterexamples and refinement](../../notes/2026-12-16-four-levels-of-enterprise-model-independence.md#canon-promotion-and-periodic-requalification)
+
+### Rent the intelligence. Retain the process
+
+**Working canon · December 16, 2026 · Author approved**
+
+> **Rent the intelligence. Retain the process**
+
+**Let me explain why I say that.**
+
+Renting intelligence must not inadvertently surrender control over the business process, institutional knowledge, operating state, evidence requirements, decision authority or the ability to qualify and operate a replacement. Retain the process definitions, portable methodology, governance and execution records needed to sustain the required business outcome. This does not require every mechanism to be self-hosted or forbid a consciously accepted supplier dependency. The requirements determine the necessary degree of independence.
+
+Separate scheduling (deterministic automation), methodology (portable skill or equivalent versioned procedure), reasoning (replaceable agent/model), enforcement (harness), and retained records (controlled repositories). Conventional automation is preferable wherever reasoning is unnecessary. A provider-specific runtime or skill wrapper may be useful, but is not the sole authoritative process definition. Ownership of documents alone does not prove the process can run independently.
+
+For critical workloads, demonstrate replacement against the business outcome, evidence contract, control boundaries, time and cost limits; use the existing vendor-exit exercises. Establish independent verification and a named accountable human owner. The approval process remains under the authority of that owner, not the rented agent.
+
+**Stress test:** The Playbook itself rents AI intelligence for periodic canon requalification. Can we recover every approved canonical document; recover the review methodology and historical findings; invoke a different model; produce findings against the same evidence and acceptance requirements; and preserve governance and approval? Documentation recovery, alternative invocation, output equivalence and enforcement must each be evidenced separately. The [initial qualification assessment](../../notes/2026-12-16-four-levels-of-enterprise-model-independence.md#initial-exit-qualification-assessment) identifies gaps; the existence of a scheduled task does not demonstrate substitution.
+
+**Revision condition:** Reassess retained assets, portability, replacement evidence and dependency boundaries as the business need, platform, provider, governance or cost changes. An alternate workflow may use different software or ordinary automation if it delivers and verifies the required business capability.

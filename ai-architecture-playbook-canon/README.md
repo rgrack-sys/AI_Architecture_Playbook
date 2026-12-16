@@ -114,6 +114,7 @@ Approved examples include [data access and training](canon/01-ai-foundations.md#
    - [Portable agency and retained institutional knowledge](canon/03-agentic-architecture-governed-delegation.md#november-20-2026--portable-agency-and-retained-institutional-knowledge) (November 20, 2026)
    - [Who is holding my cheese hostage?](canon/03-agentic-architecture-governed-delegation.md#who-is-holding-my-cheese-hostage) — supplier dependence, retained expertise and the cost of leaving (December 15, 2026)
    - [The Four Choices of Enterprise Model Independence](canon/03-agentic-architecture-governed-delegation.md#the-four-choices-of-enterprise-model-independence) — choices and implications, not a maturity hierarchy (December 16, 2026)
+   - [Rent the intelligence. Retain the process](canon/03-agentic-architecture-governed-delegation.md#rent-the-intelligence-retain-the-process) — retain portable process, evidence, state and governance (December 16, 2026)
    - Closed-loop outcome feedback
    - [Proving a change falls within an approved class](canon/03-agentic-architecture-governed-delegation.md#proving-a-change-falls-within-an-approved-class)
    - [Memory and the authority to act, procedure changes and acceptance tests](canon/03-agentic-architecture-governed-delegation.md#14-memory-and-the-authority-to-act)
@@ -143,3 +144,7 @@ See [the hook, counterquestion and two exit exercises](canon/03-agentic-architec
 > **Independence is an architectural choice, not a maturity score.**
 
 See [the four choices, trade-offs and evidence requirements](canon/03-agentic-architecture-governed-delegation.md#the-four-choices-of-enterprise-model-independence).
+
+> **Rent the intelligence. Retain the process**
+
+See [the teaching unit and exit-qualification questions](canon/03-agentic-architecture-governed-delegation.md#rent-the-intelligence-retain-the-process).

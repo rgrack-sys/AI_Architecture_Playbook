@@ -190,3 +190,7 @@ The [follow-up decision and review record](notes/2026-12-15-agent-memory-gap-ass
 ## December 16, 2026 — Choice-based model independence and periodic canon requalification
 
 The [author's promotion decision and review record](notes/2026-12-16-four-levels-of-enterprise-model-independence.md#canon-promotion-and-periodic-requalification) supersede the earlier candidate status. [Canon 03](ai-architecture-playbook-canon/canon/03-agentic-architecture-governed-delegation.md#the-four-choices-of-enterprise-model-independence) adopts the four choices with implications, counterexamples and evidence requirements. The [canon governance rule](ai-architecture-playbook-canon/README.md#periodic-canon-requalification) requires periodic whole-canon review for consistency, currency and evidence, with author disposition of changes. No full review or operational drill is claimed; curriculum and presentation files remain unchanged.
+
+## December 16, 2026 — Rent the intelligence. Retain the process
+
+The [author decision and initial exit qualification assessment](notes/2026-12-16-four-levels-of-enterprise-model-independence.md#initial-exit-qualification-assessment) record the approved hook, five exit questions and documentary evidence/gaps. [Canon 03](ai-architecture-playbook-canon/canon/03-agentic-architecture-governed-delegation.md#rent-the-intelligence-retain-the-process) adopts the teaching unit. The incumbent task instructions are retained as a reconstruction aid; no independent provider-exit execution was demonstrated. No curriculum or presentation changes.
