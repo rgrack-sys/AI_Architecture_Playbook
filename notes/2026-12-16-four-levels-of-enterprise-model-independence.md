@@ -51,3 +51,46 @@ The established vendor-exit exercise tests both disappearance of access and unaf
 5. What evidence, accountable business owner and periodic exercises would establish the required independence for each critical workload?
 
 Preserve the original framework while evaluating these questions. No new canon, syllabus or presentation revisions are authorized or implied by the preservation decision.
+
+## Stress test — December 16, 2026
+
+**Author request:** “Lets vet the 4 levels now - are they truly progressive levels of independence or are they independent capabilities?”
+
+**Review disposition (assistant analysis; awaiting author decision):** Retain the four capabilities; reject the claim that they necessarily form a cumulative maturity hierarchy. Recommend renaming the candidate **The Four Dimensions of Enterprise Model Independence**. The original formulation above remains intact.
+
+### Counterexamples
+
+- Substitution without independent execution: an enterprise qualifies multiple hosted services but cannot self-host any of them.
+- Execution without substitution: an enterprise independently operates a single model but has no qualified replacement for the workload.
+- Reproduction without proven production execution or substitution: a research team develops a model but has not qualified its production runtime, controls or replacement behavior.
+
+A strict level model requires higher levels to imply all lower levels. The examples defeat that implication. Access is a baseline for consuming or operating a model, not proof of independence. Other capabilities can be assessed separately; they are not mathematically independent in every interpretation. Define the assessed workload, model, timeframe and dependency boundary first.
+
+Two broad forms of independence emerge: supplier/operational independence (continuity despite loss or unacceptable terms of the incumbent) and technological independence (control of execution or development without the original developer's service). Execution and development may enable substitution; neither guarantees it.
+
+### Proposed revised assessment
+
+| Dimension | Question | Evidence |
+| --- | --- | --- |
+| Access | Can I use it? | Demonstrated ability to consume the required capability. |
+| Substitution | Can I replace it? | Qualified alternative meets business requirements within acceptable time, cost and risk boundaries. |
+| Execution | Can I run it independently? | Demonstrated operation without the original model provider's service, within a stated dependency boundary. |
+| Reproduction | Can I build it independently? | Demonstrated ability to develop a model meeting defined technical requirements. |
+
+An enterprise need not achieve every dimension. Hardware, cloud infrastructure, runtime, licensing and support may remain dependent on other suppliers. Scope independence relative to the dependency being assessed. Profiles are illustrative, not scored enterprise evidence.
+
+Distinguish exact model reproduction (same model and parameters), functional model reproduction (another model meeting defined technical requirements) and business-capability reproduction (same required outcome, potentially using non-LLM technology). The last is not model reproduction; it may satisfy the broader vendor-exit obligation. A model developer is not automatically a qualified production operator or substitute provider.
+
+### Architectural application and limits
+
+Ask: **What independence does this business capability require, and can we prove that we have it?**
+
+For each critical workload determine acceptable external dependencies, interruption and cost boundaries, qualified alternatives, accountable owner, authority to switch, retained operational expertise, and independent evidence of the required outcome and controls. Reuse Canon 03's access-loss and price-shock exercises. This logical review uses hypothetical counterexamples, not external empirical evidence or completed operational tests.
+
+**Proposed teaching hook (not approved):** “You don't need to be able to build it. You need to be able to replace it.”
+
+Let me explain why I say that. The enterprise architecture objective is sustaining the business capability within business-approved limits, rather than technological self-sufficiency. Independent development can be necessary where no qualified alternative exists; it is a requirements-derived decision, not a universal starting assumption. Replacement may also be conventional automation or a staffed manual process, if independently demonstrated to meet the required outcome.
+
+### Disposition
+
+Retain the four concepts, reject strict hierarchy, retain separate assessment, reject a universal requirement to attain all four, support business-requirements-derived independence using existing canon, and reject equivalence of model reproduction and business-capability reproduction. The framework renaming, revised definitions and teaching hook remain candidates until the author explicitly accepts them. No approved canon or presentation materials changed.
