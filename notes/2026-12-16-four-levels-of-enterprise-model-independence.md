@@ -94,3 +94,38 @@ Let me explain why I say that. The enterprise architecture objective is sustaini
 ### Disposition
 
 Retain the four concepts, reject strict hierarchy, retain separate assessment, reject a universal requirement to attain all four, support business-requirements-derived independence using existing canon, and reject equivalence of model reproduction and business-capability reproduction. The framework renaming, revised definitions and teaching hook remain candidates until the author explicitly accepts them. No approved canon or presentation materials changed.
+
+## Author refinement — choices with implications, not a strict formula
+
+**Date:** December 16, 2026
+
+> it never felt right as a heirarchy . we need to enhance the notion that these are choices with implications - not a strict formula
+
+**Decision captured:** The hierarchy is rejected. The framework should support architectural choices and their consequences, not prescribe progression or assign maturity rankings. Preserve the original concepts and earlier review as provenance. The following wording and teaching hook are proposed refinements, not yet approved canon.
+
+### The Four Choices of Enterprise Model Independence (proposed title)
+
+| Architectural choice | What we gain | What we assume responsibility for |
+| --- | --- | --- |
+| Access — consume it | Speed to market, reduced infrastructure requirements | Supplier dependency, pricing exposure, service availability |
+| Substitution — retain the ability to replace it | Negotiating leverage, business continuity | Portability, alternative qualification, transition costs |
+| Execution — operate it independently | Deployment control, version control, operational autonomy | Infrastructure, security, performance, operational expertise |
+| Reproduction — develop it independently | Greater control over underlying technology | Training data, engineering expertise, compute, research and ongoing development |
+
+These are not mutually exclusive options or steps in a formula. Access is a baseline for use; substitution, autonomous execution and independent development are capabilities architects may choose to invest in, retain, or deliberately forgo. Each is assessed against a defined workload, timeframe and supplier boundary. Choose combinations by requirements; retain evidence that claimed capabilities have actually been qualified.
+
+Every choice introduces or retains dependencies, reallocates responsibilities, and has economic consequences. Greater control can reduce one dependency while increasing another. Outsourcing does not transfer ultimate business accountability. There is no presumption that developing a model is superior to renting access.
+
+Illustrative choices: hosted access for low-criticality meeting summaries, qualified substitutes for customer service, autonomous execution for sensitive analysis if requirements warrant it, independent model development for a business whose competitive advantage depends on it. These are hypothetical, not prescribing those choices for every such workload.
+
+### Proposed teaching unit
+
+**Independence is an architectural choice, not a maturity score.**
+
+Let me explain why I say that. The architect's responsibility is not to maximize independence. Determine which dependencies are acceptable, which must be mitigated, and which are unacceptable, in light of business criticality, cost, risk, security, regulatory obligations, competitive differentiation, recovery requirements and retained expertise.
+
+The choice is justified by the business outcome, not by the existence of the technology. A chosen dependency must be explicit, understood, owned and governed. A claimed alternative should be proven against expected outcomes, budget, capacity, recovery limits and controls. See the existing vendor-exit principle and its two exercises in Canon 03.
+
+Do not interpret the absence of a capability as a deficiency without a business requirement for it. No single score or sequence is implied. Revisit decisions when the business need, economics, supplier terms or available alternatives change.
+
+**Status:** Author direction on choice framing accepted as a refinement request; proposed title, hook and final canon wording remain subject to author acceptance. No canon, curriculum or presentation files changed.
