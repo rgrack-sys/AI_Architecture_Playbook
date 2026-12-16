@@ -942,3 +942,32 @@ For each exercise, record who did the work, elapsed time, costs, backlog and ind
 **What if no viable substitute exists?** An optional feature may be retired once outstanding commitments are resolved. For a critical function, record the gap, consequences, contingency, accountable executive’s decision and review date. Risk acceptance cannot turn a failed or untested exit into a pass.
 
 [Author decision, evidence and counterexamples](../../notes/2026-12-15-who-moved-my-cheese.md#canon-decision-and-review)
+
+### The Four Choices of Enterprise Model Independence
+
+**Working canon · December 16, 2026 · Author approved following stress test**
+
+> **Independence is an architectural choice, not a maturity score.**
+
+**Let me explain why I say that.**
+
+The architect's responsibility is not to maximize technological independence. It is to determine which dependencies the business is willing to accept, which it must mitigate, and which it cannot afford to surrender. Requirements, business criticality, economics, security, governance, competitive differentiation, recovery and retained expertise determine the appropriate choices.
+
+| Architectural choice | Question | What we gain | Responsibilities and implications | Evidence of capability |
+| --- | --- | --- | --- | --- |
+| Access — consume it | Can I use it? | Speed to market, reduced infrastructure requirements | Supplier dependency, pricing exposure, service availability | Demonstrated consumption of the required capability |
+| Substitution — retain the ability to replace it | Can I replace it? | Negotiating leverage, continuity | Portability, alternative qualification, transition costs | A qualified alternative meets minimum business requirements within agreed time, cost, risk and control boundaries |
+| Execution — operate it independently | Can I run it myself? | Deployment and version control, operational autonomy | Infrastructure, security, performance, operational expertise | Demonstrated operation without the original model provider's service, within the stated dependency boundary |
+| Reproduction — develop it independently | Can I build it myself? | Greater control over underlying technology | Training data, engineering expertise, compute, research and ongoing development | Demonstrated independent model development meeting defined technical requirements |
+
+These are choices with implications, not mandatory steps, exclusive alternatives, a maturity score or a strict formula. Access is a baseline for use, not proof of independence. An enterprise may choose different combinations for different business capabilities. A missing capability is an architectural deficiency only when required by the business. Every choice introduces or retains dependencies, reallocates responsibilities and has economic consequences. Outsourcing does not transfer ultimate business accountability.
+
+**Stress test.** A multi-provider enterprise may demonstrate substitution without independently executing a model. An enterprise can independently execute a single open-weight model without qualifying any substitute. A model-development team may demonstrate reproduction without proving production execution or a viable replacement. These counterexamples disprove a cumulative hierarchy. Independent execution or reproduction may enable substitution, but neither guarantees it.
+
+Assess independence relative to the particular supplier, service, model, workload, time horizon and dependency being evaluated. Independent execution can remove dependence on a model-hosting service while retaining dependence on hardware, cloud infrastructure, runtime, license or support. Reproduction may mean an exact trained model or a functionally adequate independently developed model; state which is required. Reproducing a business capability with different technology or conventional automation is not reproducing the model, but it may satisfy the business's continuity requirement.
+
+**Architectural application.** For each critical workload, establish the minimum acceptable business outcome, required controls, limits on suspension and loss, transition time and cost, accountable business owner, authority to switch, and retained expertise. Record dependency decisions, rationale, alternatives, evidence, and review triggers. Use the existing [vendor-exit drill](#acceptance-test-vendor-exit--relocation-drill) and the two exercises above to qualify claimed substitution. A planned or untested fallback is not a demonstrated capability. Where no qualified alternative exists, follow the documented gap, contingency and risk-acceptance discipline above.
+
+**Revision condition.** Reassess choices after changes to business criticality, costs, licensing, infrastructure, supplier terms, qualified alternatives or retained expertise. Developing a model may be necessary for some enterprises and wasteful for others; do not assume greater technical independence is inherently superior.
+
+[Author decision, original hierarchy, counterexamples and refinement](../../notes/2026-12-16-four-levels-of-enterprise-model-independence.md#canon-promotion-and-periodic-requalification)

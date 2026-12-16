@@ -186,3 +186,7 @@ The [follow-up decision and review record](notes/2026-12-15-agent-memory-gap-ass
 ## December 16, 2026 — Four Levels of Enterprise Model Independence
 
 [Framework candidate and session record](notes/2026-12-16-four-levels-of-enterprise-model-independence.md) preserves the author-requested four-level classification (Access, Substitution, Execution, Reproduction), discussion of closed versus open weights, relationship to the existing vendor-exit principle, and deferred vetting questions. Preservation requested; not yet approved canon. No canon, curriculum or presentation files changed.
+
+## December 16, 2026 — Choice-based model independence and periodic canon requalification
+
+The [author's promotion decision and review record](notes/2026-12-16-four-levels-of-enterprise-model-independence.md#canon-promotion-and-periodic-requalification) supersede the earlier candidate status. [Canon 03](ai-architecture-playbook-canon/canon/03-agentic-architecture-governed-delegation.md#the-four-choices-of-enterprise-model-independence) adopts the four choices with implications, counterexamples and evidence requirements. The [canon governance rule](ai-architecture-playbook-canon/README.md#periodic-canon-requalification) requires periodic whole-canon review for consistency, currency and evidence, with author disposition of changes. No full review or operational drill is claimed; curriculum and presentation files remain unchanged.

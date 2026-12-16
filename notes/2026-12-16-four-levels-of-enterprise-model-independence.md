@@ -129,3 +129,19 @@ The choice is justified by the business outcome, not by the existence of the tec
 Do not interpret the absence of a capability as a deficiency without a business requirement for it. No single score or sequence is implied. Revisit decisions when the business need, economics, supplier terms or available alternatives change.
 
 **Status:** Author direction on choice framing accepted as a refinement request; proposed title, hook and final canon wording remain subject to author acceptance. No canon, curriculum or presentation files changed.
+
+## Canon promotion and periodic requalification
+
+**Date:** December 16, 2026
+
+**Author decision:**
+
+> lets promote them to canon.  
+> there is a rule that we need to make sure is in this process, ans that rule is periodically review all of canon to make sure we are not contradicting old canon.  it may be outdated or we may not being logically consistent.   
+> this doesnt need to be every time we add to canon, but it should be something we do
+
+**Disposition:** Approve the four choice-based concepts following the recorded counterexample review. The original hierarchy and interim dimensions proposal are historical; they are not current canon. Canon 03 adds [The Four Choices of Enterprise Model Independence](../ai-architecture-playbook-canon/canon/03-agentic-architecture-governed-delegation.md#the-four-choices-of-enterprise-model-independence), its teaching hook, implications, evidence and scope limits, alongside the established supplier-dependency principle. The canon index adds the [Periodic canon requalification rule](../ai-architecture-playbook-canon/README.md#periodic-canon-requalification), including evidence, recorded findings and author disposition rather than silent revision.
+
+**Targeted reconciliation:** The new choice framework supports the existing requirements-first technology-selection principle in Canon 02 and the vendor-exit/relocation and price-shock tests in Canon 03. Deliberate risk acceptance is not proof of substitutability. Independent execution does not eliminate all supplier dependencies. The review uses previously recorded conceptual counterexamples; no operational experiment or comprehensive canon-wide requalification has yet been performed. Curriculum and presentation files are unchanged.
+
+The author requested periodic review but did not specify a frequency; a monthly default is proposed as a practical initial cadence given the current volume of canon additions. The review is not a gate on every addition, and findings should be submitted for author disposition before changing approved principles.

@@ -22,6 +22,25 @@ Every important principle should eventually include:
 
 Future conversations should **refine the canon rather than reinvent it**.
 
+## Periodic canon requalification
+
+**Author direction accepted December 16, 2026.**
+
+> **Canon is authoritative, not immutable.**
+
+**Periodically review all of canon for continuing validity and collective consistency.** Individual additions may be defensible on their own while conflicting with older principles, obsolete assumptions or the methodology as a whole. The existing rule, “Nothing becomes canon until we try to break it,” remains the entry discipline. Periodic requalification is a complementary lifecycle discipline, not a mandatory full-canon review after every addition.
+
+A review must:
+
+- Identify the exact reviewed Git revision and inventory all current canonical papers and governing conventions; use superseded canon and supporting corpus as historical evidence, not as current authority.
+- Check logical consistency, contradictory prescriptions, terminology drift, outdated technical/business assumptions, evidence quality, exceptions, and alignment across the methodology. Compare relevant curriculum, presentations and talk tracks against the current canon so obsolete teaching can be identified.
+- Distinguish an actual contradiction from a difference in scope, risk, business context, or intentional teaching shorthand. Vet hooks together with their explanations.
+- Record each finding with exact canon locations and the conflicting wording or dated evidence; classify it as contradiction, obsolescence, ambiguity, terminology drift, missing qualification, teaching drift, or no defect. State the consequence, proposed resolution, and any uncertainty or research needed.
+- Give the author the findings and recommendations for disposition. Do not silently rewrite old canon or treat a new principle as automatically superseding an earlier one. If correction is approved, preserve the original reasoning and date, identify which text is superseded and why, update affected references and teaching artifacts as appropriate, commit changes to Git, and verify the result.
+- Preserve a dated review record, including scope, revision, limitations, dispositions and unresolved items; record a no-findings outcome when appropriate.
+
+Set a recurring review cadence proportionate to the rate and consequence of change. Material changes, credible challenges, or detected inconsistencies may justify an earlier targeted or full review. A periodic review does not delay correction of a known serious error. The author retains approval authority over changes to canon.
+
 ## Teaching convention: catchphrase, then explanation
 
 **Author direction accepted November 23, 2026.**
@@ -94,6 +113,7 @@ Approved examples include [data access and training](canon/01-ai-foundations.md#
    - Model Gateway / Model Policy abstraction
    - [Portable agency and retained institutional knowledge](canon/03-agentic-architecture-governed-delegation.md#november-20-2026--portable-agency-and-retained-institutional-knowledge) (November 20, 2026)
    - [Who is holding my cheese hostage?](canon/03-agentic-architecture-governed-delegation.md#who-is-holding-my-cheese-hostage) — supplier dependence, retained expertise and the cost of leaving (December 15, 2026)
+   - [The Four Choices of Enterprise Model Independence](canon/03-agentic-architecture-governed-delegation.md#the-four-choices-of-enterprise-model-independence) — choices and implications, not a maturity hierarchy (December 16, 2026)
    - Closed-loop outcome feedback
    - [Proving a change falls within an approved class](canon/03-agentic-architecture-governed-delegation.md#proving-a-change-falls-within-an-approved-class)
    - [Memory and the authority to act, procedure changes and acceptance tests](canon/03-agentic-architecture-governed-delegation.md#14-memory-and-the-authority-to-act)
@@ -119,3 +139,7 @@ Approved examples include [data access and training](canon/01-ai-foundations.md#
 > **Never surrender the capability to replace the capability you rent**
 
 See [the hook, counterquestion and two exit exercises](canon/03-agentic-architecture-governed-delegation.md#who-is-holding-my-cheese-hostage) in Canon 03.
+
+> **Independence is an architectural choice, not a maturity score.**
+
+See [the four choices, trade-offs and evidence requirements](canon/03-agentic-architecture-governed-delegation.md#the-four-choices-of-enterprise-model-independence).
