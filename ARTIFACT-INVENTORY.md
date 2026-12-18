@@ -194,3 +194,7 @@ The [author's promotion decision and review record](notes/2026-12-16-four-levels
 ## December 16, 2026 — Rent the intelligence. Retain the process
 
 The [author decision and initial exit qualification assessment](notes/2026-12-16-four-levels-of-enterprise-model-independence.md#initial-exit-qualification-assessment) record the approved hook, five exit questions and documentary evidence/gaps. [Canon 03](ai-architecture-playbook-canon/canon/03-agentic-architecture-governed-delegation.md#rent-the-intelligence-retain-the-process) adopts the teaching unit. The incumbent task instructions are retained as a reconstruction aid; no independent provider-exit execution was demonstrated. No curriculum or presentation changes.
+
+## December 17, 2026 — Full model-independence and process-portability dialogue
+
+[Conversation archive](notes/corpus/2026-12-16-model-independence-and-process-portability-conversation.md) preserves the substantive user/assistant exchange in chronological order from LLM families through model weights, the discarded hierarchy, the four choices, periodic requalification, provider-dependency challenge, the retained-process principle and the five-question self-assessment. Classified as supporting corpus, not canon; transcribed from available conversation text, with diagrams/UI converted to Markdown and routine progress/tool messages omitted. The [decision record](notes/2026-12-16-four-levels-of-enterprise-model-independence.md) and current canon remain the authoritative dispositions.
