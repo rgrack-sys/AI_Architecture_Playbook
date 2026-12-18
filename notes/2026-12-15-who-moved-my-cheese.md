@@ -4,6 +4,8 @@
 
 Reading note and discussion · December 15, 2026 · The [canon decision and review](#canon-decision-and-review) records the scope of the subsequent approval. Earlier discussion statuses are preserved as history.
 
+[Full conversation transcript](corpus/2026-12-15-who-moved-my-cheese-conversation.md) · Read the questions, replies and revisions that led to the principle.
+
 ## Synopsis
 
 At a reunion, a group of former classmates discuss how much their lives have changed. One of them tells a story about two mice, Sniff and Scurry, and two tiny people, Hem and Haw, who live in a maze. All four discover a large supply of cheese at the same station. For Hem and Haw, the cheese represents what people count on for happiness and security, such as a career, a relationship, or a familiar way of life.

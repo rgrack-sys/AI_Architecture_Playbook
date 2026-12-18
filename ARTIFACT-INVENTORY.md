@@ -198,3 +198,7 @@ The [author decision and initial exit qualification assessment](notes/2026-12-16
 ## December 17, 2026 — Full model-independence and process-portability dialogue
 
 [Conversation archive](notes/corpus/2026-12-16-model-independence-and-process-portability-conversation.md) preserves the substantive user/assistant exchange in chronological order from LLM families through model weights, the discarded hierarchy, the four choices, periodic requalification, provider-dependency challenge, the retained-process principle and the five-question self-assessment. Classified as supporting corpus, not canon; transcribed from available conversation text, with diagrams/UI converted to Markdown and routine progress/tool messages omitted. The [decision record](notes/2026-12-16-four-levels-of-enterprise-model-independence.md) and current canon remain the authoritative dispositions.
+
+## December 17, 2026 — Who is holding my cheese hostage?
+
+The [conversation transcript](notes/corpus/2026-12-15-who-moved-my-cheese-conversation.md) preserves Richard’s prompts, Oscar’s replies and progress updates from the December 15 discussion through the December 17 archive request. The [decision record](notes/2026-12-15-who-moved-my-cheese.md#canon-decision-and-review) identifies which ideas entered Canon 03. The transcript adds no new approvals.
